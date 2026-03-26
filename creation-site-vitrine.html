@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Création de Site Vitrine | ARKEDIA 3D — Site Internet Abidjan</title>
+<meta name="description" content="Création de sites vitrines modernes et performants à Abidjan. Design sur-mesure, mobile-first, SEO intégré, visite virtuelle 3D en option. Pour commerces, artisans et PME ivoiriennes.">
+<meta name="keywords" content="création site internet abidjan, site web commerce côte d'ivoire, site vitrine artisan abidjan, site responsive mobile, site professionnel abidjan">
+<meta property="og:title" content="Création de Site Vitrine — ARKEDIA 3D">
+<meta property="og:description" content="Votre commerce mérite un site qui lui ressemble. Design sur-mesure, rapide, optimisé SEO, avec visite virtuelle intégrée.">
+<meta property="og:url" content="https://www.arkedia3d.ci/creation-site-vitrine">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+
+
+/*=============================================
+  ARKEDIA 3D — PHOTO & VIDÉO PROFESSIONNELLE
+  Design System v3 · White Label
+=============================================*/
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg-primary:#050d1a;--bg-secondary:#0a1628;--bg-tertiary:#0f1f35;--bg-surface:#142a45;
+  --accent:#00F5FF;--accent-glow:rgba(0,245,255,0.15);
+  --accent-gradient:linear-gradient(135deg,#00F5FF 0%,#0080FF 100%);
+  --orange-gradient:linear-gradient(135deg,#F59E0B,#F97316,#FB923C);
+  --pole-immersion:#00F5FF;--pole-construction:#FF6B35;--pole-digital:#7C3AED;
+  --text-primary:#ffffff;--text-secondary:#b8c5d4;--text-muted:#6b7b8d;
+  --glass-card:rgba(20,30,50,0.7);--glass-blur:blur(10px);
+  --glass-border:rgba(255,255,255,0.08);--glass-hover:rgba(0,245,255,0.3);
+  --shadow-lg:0 20px 60px rgba(0,0,0,0.5);--shadow-glow:0 0 20px rgba(0,245,255,0.2);
+  --font-h:'Sora',sans-serif;--font-b:'DM Sans',sans-serif;
+  --ease:.3s ease;--smooth:.4s cubic-bezier(.4,0,.2,1);
+  --red-card:rgba(220,38,38,0.08);--red-border:rgba(220,38,38,0.25);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--bg-primary);color:var(--text-secondary);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.7}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+::selection{background:var(--accent);color:var(--bg-primary)}
+.container{max-width:1280px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+h1,h2,h3,h4,h5{font-family:var(--font-h);color:var(--text-primary);font-weight:700}
+
+/* ═══ GLASS ═══ */
+.glass-card{background:var(--glass-card);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);border-radius:20px;padding:clamp(1.5rem,3vw,2.5rem);transition:transform var(--smooth),box-shadow var(--smooth),border-color var(--smooth);position:relative;overflow:hidden}
+.glass-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--glass-hover)}
+.glass-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);opacity:0;transition:opacity .3s}
+.glass-card:hover::before{opacity:1}
+.text-gradient{background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.label{display:inline-flex;align-items:center;gap:8px;font:600 .72rem/1 var(--font-h);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);padding:8px 18px;border-radius:50px;border:1px solid rgba(0,245,255,.2);background:var(--accent-glow)}
+.dot{width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulseDot 2s ease infinite;box-shadow:0 0 8px var(--accent)}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.5)}}
+
+/* ═══ BUTTONS ═══ */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;font:600 .85rem/1 var(--font-h);border-radius:12px;cursor:pointer;transition:all var(--smooth);border:none;letter-spacing:.02em}
+.btn-orange{background:var(--orange-gradient);color:var(--bg-primary);box-shadow:0 4px 25px rgba(249,115,22,.3)}
+.btn-orange:hover{box-shadow:0 8px 40px rgba(249,115,22,.45);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+.btn-ghost:hover{background:var(--accent-glow);box-shadow:var(--shadow-glow);transform:translateY(-2px)}
+.btn-outline{background:transparent;border:1.5px solid var(--glass-border);color:var(--text-primary)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-glow)}
+.btn-whatsapp{background:#25D366;color:#fff;box-shadow:0 4px 20px rgba(37,211,102,.3)}
+.btn-whatsapp:hover{box-shadow:0 8px 30px rgba(37,211,102,.5);transform:translateY(-2px)}
+
+/* ═══ SECTION HEADER ═══ */
+.section-header{text-align:center;margin-bottom:56px}
+.section-header .overline{font:600 .72rem/1 var(--font-h);letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.section-header h2{font:700 clamp(1.75rem,3.5vw,2.8rem)/1.15 var(--font-h);letter-spacing:-.02em;margin-bottom:14px}
+.section-header p{font:400 clamp(.95rem,1.5vw,1.15rem)/1.6 var(--font-b);color:var(--text-secondary);max-width:580px;margin:0 auto}
+
+/* ═══ NAVBAR ═══ */
+.navbar{position:fixed;top:0;width:100%;z-index:100;background:rgba(5,13,26,.6);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--glass-border);transition:all .3s}
+.navbar.scrolled{background:rgba(5,13,26,.95)}
+.navbar .container{display:flex;align-items:center;justify-content:space-between;height:72px}
+.navbar__logo{font:700 1.3rem/1 var(--font-h);letter-spacing:.05em;display:flex;align-items:center;gap:10px;color:var(--text-primary)}
+.navbar__logo span{color:var(--accent)}
+.navbar__logo img{height:32px;width:auto}
+.navbar__menu{display:flex;align-items:center;gap:2rem;list-style:none}
+.navbar__menu a{font:500 .9rem/1 var(--font-b);color:var(--text-secondary);transition:color .2s}
+.navbar__menu a:hover{color:var(--accent)}
+.navbar__cta{background:var(--orange-gradient)!important;color:var(--bg-primary)!important;font-weight:600!important;padding:10px 22px;border-radius:10px;font-size:.85rem!important}
+.burger{display:none;cursor:pointer;background:none;border:none;color:var(--text-primary)}
+.mobile-nav{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--bg-secondary);backdrop-filter:blur(20px);padding:80px 24px;z-index:999;transition:.4s cubic-bezier(.4,0,.2,1);border-left:1px solid var(--glass-border)}
+.mobile-nav.open{right:0}
+.mobile-nav ul{list-style:none;display:flex;flex-direction:column;gap:24px}
+.mobile-nav a{font:500 1.05rem/1 var(--font-b);color:var(--text-secondary)}
+.mobile-close{position:absolute;top:20px;right:20px;cursor:pointer;color:var(--text-muted);background:none;border:none}
+
+/* ═══ HERO ═══ */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 50% 0%,rgba(0,245,255,.06) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 80% 70%,rgba(0,128,255,.04) 0%,transparent 50%);pointer-events:none}
+.hero::after{content:'';position:absolute;left:0;width:100%;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.2;z-index:1;animation:scanLine 5s ease infinite}
+@keyframes scanLine{0%{top:15%;opacity:0}10%{opacity:.25}90%{opacity:.25}100%{top:85%;opacity:0}}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,245,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,245,255,.03) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.hero .container{position:relative;z-index:2}
+.hero-content{max-width:760px}
+.hero h1{font:800 clamp(2.2rem,5vw,3.8rem)/1.05 var(--font-h);letter-spacing:-.03em;text-transform:uppercase;margin:20px 0}
+.hero-sub{font:400 clamp(1rem,2vw,1.2rem)/1.6 var(--font-b);color:var(--text-secondary);max-width:580px;margin-bottom:32px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.hero-stats{display:flex;gap:40px;flex-wrap:wrap}
+.hero-stat .num{font:800 2rem/1 var(--font-h);color:var(--accent)}
+.hero-stat .txt{font:400 .78rem/1 var(--font-b);color:var(--text-muted);margin-top:6px;text-transform:uppercase;letter-spacing:.08em}
+
+/* ═══ PROBLEM vs SOLUTION ═══ */
+.pbs-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.pbs-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:0 auto}
+.pbs-card{border-radius:20px;padding:36px 32px}
+.pbs-pain{background:var(--red-card);border:1px solid var(--red-border)}
+.pbs-pain h3{color:#f87171}
+.pbs-fix{background:var(--accent-glow);border:1px solid rgba(0,245,255,.25);transform:scale(1.03)}
+.pbs-fix h3{color:var(--accent)}
+.pbs-card h3{font:700 1.15rem/1.3 var(--font-h);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.pbs-card ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.pbs-card li{font:400 .92rem/1.5 var(--font-b);display:flex;align-items:flex-start;gap:10px}
+.pbs-card li i{flex-shrink:0;margin-top:3px}
+
+/* ═══ PRESTATIONS (Split alternating) ═══ */
+.presta-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.presta-row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1100px;margin:0 auto;padding:40px 0}
+.presta-row:not(:last-child){border-bottom:1px solid var(--glass-border)}
+.presta-row.reverse .presta-visual{order:-1}
+.presta-visual{border-radius:16px;overflow:hidden;border:1px solid var(--glass-border);background:var(--bg-tertiary);aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+.presta-visual-placeholder{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--text-muted);font:400 .82rem/1.4 var(--font-b);text-align:center;padding:20px}
+.presta-visual-placeholder i{color:var(--accent);opacity:.5}
+.presta-text .pt-label{font:600 .68rem/1 var(--font-h);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.presta-text h3{font:700 clamp(1.2rem,2.5vw,1.6rem)/1.2 var(--font-h);margin-bottom:14px}
+.presta-text p{font:400 .95rem/1.65 var(--font-b);color:var(--text-secondary);margin-bottom:16px}
+.presta-text .pt-highlight{font:500 .88rem/1.5 var(--font-b);color:var(--accent);display:flex;align-items:center;gap:8px}
+
+/* ═══ GALLERY ═══ */
+.gallery-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.gallery-filters{display:flex;justify-content:center;gap:8px;margin-bottom:40px;flex-wrap:wrap}
+.gal-btn{padding:10px 22px;border-radius:50px;font:600 .8rem/1 var(--font-h);cursor:pointer;border:1px solid var(--glass-border);color:var(--text-muted);background:transparent;transition:all var(--ease);letter-spacing:.04em;text-transform:uppercase}
+.gal-btn:hover{border-color:var(--accent);color:var(--accent)}
+.gal-btn.active{background:var(--accent-gradient);color:var(--bg-primary);border-color:transparent}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:0 auto}
+.gal-item{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--bg-tertiary);border:1px solid var(--glass-border);position:relative;cursor:pointer;transition:all var(--smooth)}
+.gal-item:hover{transform:scale(1.03);box-shadow:var(--shadow-lg);border-color:var(--glass-hover)}
+.gal-item-inner{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-muted);font:400 .8rem/1.3 var(--font-b);text-align:center;padding:16px}
+.gal-item-inner i{color:var(--accent);opacity:.4}
+.gal-overlay{position:absolute;bottom:0;left:0;right:0;padding:14px 16px;background:linear-gradient(transparent,rgba(5,13,26,.85));opacity:0;transition:opacity .3s}
+.gal-item:hover .gal-overlay{opacity:1}
+.gal-overlay span{font:600 .75rem/1 var(--font-h);color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.gal-overlay p{font:400 .82rem/1.3 var(--font-b);color:var(--text-secondary);margin-top:4px}
+.gallery-more{text-align:center;margin-top:32px}
+
+/* ═══ SECTORS ACCORDION ═══ */
+.sectors-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.sectors-list{max-width:800px;margin:0 auto}
+.sector-item{border-bottom:1px solid var(--glass-border)}
+.sector-trigger{width:100%;text-align:left;padding:22px 0;cursor:pointer;background:none;border:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sector-trigger h4{font:600 1rem/1.3 var(--font-h);color:var(--text-secondary);transition:color .3s}
+.sector-trigger i{color:var(--text-muted);transition:transform .3s,color .3s;flex-shrink:0}
+.sector-item.active .sector-trigger h4{color:var(--accent)}
+.sector-item.active .sector-trigger i{transform:rotate(180deg);color:var(--accent)}
+.sector-body{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.4,0,.2,1)}
+.sector-body-inner{padding:0 0 20px}
+.sector-body p{font:400 .9rem/1.6 var(--font-b);color:var(--text-muted)}
+
+/* ═══ STATS ═══ */
+.stats-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary);position:relative;overflow:hidden}
+.stats-section::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(0,245,255,.05) 0%,transparent 70%);bottom:-200px;right:-100px;pointer-events:none}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1000px;margin:0 auto}
+.stat-card{text-align:center;padding:36px 20px;border-radius:20px;background:var(--glass-card);border:1px solid var(--glass-border);transition:all var(--smooth)}
+.stat-card:hover{border-color:var(--glass-hover);transform:translateY(-3px)}
+.stat-num{font:800 2.6rem/1 var(--font-h);background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px}
+.stat-txt{font:400 .85rem/1.5 var(--font-b);color:var(--text-muted)}
+
+/* ═══ PROCESS ═══ */
+.process-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px;margin:0 auto;position:relative}
+.process-grid::before{content:'';position:absolute;top:40px;left:calc(12.5% + 10px);right:calc(12.5% + 10px);height:2px;background:linear-gradient(90deg,transparent,rgba(0,245,255,.25),rgba(0,245,255,.25),transparent)}
+.process-step{text-align:center;position:relative;z-index:1}
+.step-num{width:80px;height:80px;border-radius:50%;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font:800 1.6rem/1 var(--font-h);color:var(--accent);background:var(--bg-primary);border:2px solid rgba(0,245,255,.25);box-shadow:0 0 30px rgba(0,245,255,.08)}
+.process-step h4{font:600 .95rem/1.3 var(--font-h);margin-bottom:8px}
+.process-step p{font:400 .82rem/1.55 var(--font-b);color:var(--text-muted);max-width:220px;margin:0 auto}
+
+/* ═══ UPSELL COMBO ═══ */
+.combo-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary);position:relative;overflow:hidden}
+.combo-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 50%,rgba(249,115,22,.04) 0%,transparent 70%);pointer-events:none}
+.combo-inner{max-width:900px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.combo-inner h2{font:800 clamp(1.6rem,3.5vw,2.4rem)/1.15 var(--font-h);margin-bottom:16px}
+.combo-inner>p{font:400 1.05rem/1.6 var(--font-b);color:var(--text-secondary);max-width:600px;margin:0 auto 32px}
+.combo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:32px}
+.combo-item{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:16px;padding:24px 16px;text-align:center;transition:all var(--smooth)}
+.combo-item:hover{border-color:var(--glass-hover);transform:translateY(-3px)}
+.combo-item i{color:var(--accent);margin-bottom:12px}
+.combo-item h4{font:600 .88rem/1.3 var(--font-h);margin-bottom:6px}
+.combo-item p{font:400 .78rem/1.4 var(--font-b);color:var(--text-muted)}
+
+/* ═══ TESTIMONIALS ═══ */
+.testi-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary);overflow:hidden}
+.testi-scroll{display:flex;gap:24px;animation:scrollTesti 30s linear infinite;width:max-content}
+.testi-card{width:380px;flex-shrink:0;background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:28px}
+.testi-stars{color:#F59E0B;font-size:.85rem;margin-bottom:12px;letter-spacing:2px}
+.testi-quote{font:400 .95rem/1.6 var(--font-b);color:var(--text-secondary);font-style:italic;margin-bottom:18px;padding-left:16px;border-left:2px solid var(--accent)}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--accent-gradient);display:flex;align-items:center;justify-content:center;font:700 .85rem/1 var(--font-h);color:var(--bg-primary)}
+.testi-name{font:600 .88rem/1.2 var(--font-h);color:var(--text-primary)}
+.testi-role{font:400 .75rem/1 var(--font-b);color:var(--text-muted)}
+@keyframes scrollTesti{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ═══ FAQ ═══ */
+.faq-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--glass-border)}
+.faq-q{width:100%;text-align:left;padding:22px 0;cursor:pointer;background:none;border:none;color:var(--text-primary);font:600 .95rem/1.4 var(--font-h);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq-q i{width:18px;height:18px;color:var(--accent);transition:transform .3s;flex-shrink:0}
+.faq-q.open i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1)}
+.faq-a-inner{padding:0 0 22px;font:400 .9rem/1.7 var(--font-b);color:var(--text-muted)}
+
+/* ═══ CTA + FORM ═══ */
+.cta-section{padding:clamp(5rem,10vw,8rem) 0;position:relative;overflow:hidden}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 100%,rgba(0,245,255,.07) 0%,transparent 70%);pointer-events:none}
+.cta-inner{max-width:800px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-inner h2{font:800 clamp(1.8rem,4vw,2.8rem)/1.1 var(--font-h);margin-bottom:16px}
+.cta-inner>p{font:400 1.05rem/1.6 var(--font-b);color:var(--text-secondary);max-width:520px;margin:0 auto 36px}
+.contact-form{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:36px;margin-top:40px;text-align:left}
+.contact-form h3{font:700 1.2rem/1.3 var(--font-h);margin-bottom:24px;text-align:center}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-full{grid-column:span 2}
+.form-group label{display:block;font:500 .82rem/1 var(--font-b);color:var(--text-secondary);margin-bottom:6px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;background:rgba(15,23,42,.5);border:1px solid var(--glass-border);border-radius:10px;color:var(--text-primary);font:400 .9rem/1.4 var(--font-b);outline:none;transition:border-color .2s}
+.form-group input::placeholder,.form-group textarea::placeholder{color:var(--text-muted)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent)}
+.form-group select{appearance:none}
+.contact-submit{width:100%;padding:16px;background:var(--orange-gradient);color:var(--bg-primary);font:700 .95rem/1 var(--font-h);border:none;border-radius:12px;cursor:pointer;transition:all .3s;margin-top:8px}
+.contact-submit:hover{box-shadow:0 8px 30px rgba(249,115,22,.4);transform:translateY(-2px)}
+.form-ps{text-align:center;font:400 .78rem/1.4 var(--font-b);color:var(--text-muted);margin-top:12px}
+
+/* ═══ FOOTER ═══ */
+footer{background:#020c1b;padding:56px 0 0;color:var(--text-muted)}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px;max-width:1280px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.footer-brand{font:700 1.35rem/1 var(--font-h);color:var(--text-primary);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer-brand span{color:var(--accent)}
+.footer-brand img{height:28px}
+.footer-col h4{font:600 .9rem/1 var(--font-h);color:var(--text-primary);margin-bottom:18px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:10px;font-size:.88rem}
+.footer-col a:hover{color:var(--accent)}
+.social-row{display:flex;gap:10px}
+.social-row a{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;border:1px solid var(--glass-border);transition:all .3s}
+.social-row a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-glow)}
+.copyright{text-align:center;margin-top:48px;padding:20px;border-top:1px solid var(--glass-border);font-size:.8rem}
+.wa-float{position:fixed;bottom:28px;right:28px;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:1000;transition:transform .3s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.rd1{transition-delay:.1s}.rd2{transition-delay:.2s}.rd3{transition-delay:.3s}.rd4{transition-delay:.4s}
+@keyframes fallbackReveal{to{opacity:1;transform:translateY(0)}}
+.reveal{animation:fallbackReveal .8s ease 2s forwards}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:1024px){.pbs-grid{grid-template-columns:1fr}.presta-row{grid-template-columns:1fr;gap:24px}.presta-row.reverse .presta-visual{order:0}.gallery-grid{grid-template-columns:repeat(2,1fr)}.stats-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr);gap:40px 20px}.process-grid::before{display:none}.combo-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.navbar__menu{display:none}.burger{display:block}.hero{padding:100px 0 60px}.hero-stats{gap:20px}.gallery-grid{grid-template-columns:1fr}.stats-grid,.combo-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-full{grid-column:span 1}.pbs-fix{transform:scale(1)}}
+
+
+/* ═══ GOOGLE-SPECIFIC: POLE DIGITAL LABEL ═══ */
+.label-digital{border-color:rgba(124,58,237,.25);color:var(--pole-digital);background:rgba(124,58,237,.1)}
+.label-digital .dot{background:var(--pole-digital);box-shadow:0 0 8px var(--pole-digital)}
+
+/* ═══ GOOGLE-SPECIFIC: BIG STAT CALLOUT ═══ */
+.bigstat-section{padding:clamp(4rem,8vw,6rem) 0;background:var(--bg-primary);text-align:center;position:relative;overflow:hidden}
+.bigstat-section::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.06) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.bigstat{position:relative;z-index:1}
+.bigstat .big-num{font:900 clamp(5rem,12vw,9rem)/1 var(--font-h);background:linear-gradient(135deg,var(--pole-digital),var(--accent));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.bigstat p{font:400 clamp(1rem,2vw,1.25rem)/1.5 var(--font-b);color:var(--text-secondary);max-width:550px;margin:12px auto 0}
+.bigstat .source{font:400 .78rem/1 var(--font-b);color:var(--text-muted);margin-top:8px}
+
+/* ═══ GOOGLE-SPECIFIC: AVANT/APRÈS ═══ */
+.ba-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:900px;margin:0 auto}
+.ba-card{border-radius:20px;padding:32px 28px}
+.ba-before{background:rgba(220,38,38,.06);border:1px solid rgba(220,38,38,.2)}
+.ba-before h3{color:#f87171;font:700 1.1rem/1.3 var(--font-h);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.ba-after{background:rgba(124,58,237,.08);border:1px solid rgba(124,58,237,.25);transform:scale(1.03)}
+.ba-after h3{color:var(--pole-digital);font:700 1.1rem/1.3 var(--font-h);margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.ba-card ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.ba-card li{font:400 .9rem/1.5 var(--font-b);color:var(--text-secondary);display:flex;align-items:flex-start;gap:10px}
+
+/* ═══ GOOGLE-SPECIFIC: COMMERCES GRID ═══ */
+.commerces-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.commerces-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1100px;margin:0 auto}
+.commerce-card{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:16px;padding:24px 20px;text-align:center;transition:all var(--smooth)}
+.commerce-card:hover{border-color:rgba(124,58,237,.3);transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.commerce-card .cc-icon{font-size:2rem;margin-bottom:12px;display:block}
+.commerce-card h4{font:600 .88rem/1.3 var(--font-h);margin-bottom:6px}
+.commerce-card p{font:400 .78rem/1.4 var(--font-b);color:var(--text-muted)}
+
+/* ═══ GOOGLE-SPECIFIC: TOOLS SECTION ═══ */
+.tools-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:0 auto}
+.tool-card{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:28px 24px;transition:all var(--smooth)}
+.tool-card:hover{border-color:rgba(124,58,237,.3);transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.tool-card i{color:var(--pole-digital);margin-bottom:14px}
+.tool-card h4{font:700 1rem/1.3 var(--font-h);margin-bottom:10px}
+.tool-card p{font:400 .85rem/1.6 var(--font-b);color:var(--text-muted)}
+
+@media(max-width:1024px){.commerces-grid{grid-template-columns:repeat(2,1fr)}.tools-grid{grid-template-columns:1fr}}
+@media(max-width:768px){.ba-grid{grid-template-columns:1fr}.ba-after{transform:scale(1)}.commerces-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.commerces-grid{grid-template-columns:1fr}}
+
+
+/* ═══ VITRINE-SPECIFIC: FEATURES GRID ═══ */
+.features-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:0 auto}
+.feature-card{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:28px 24px;transition:all var(--smooth);position:relative;overflow:hidden}
+.feature-card:hover{border-color:rgba(124,58,237,.3);transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.feature-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--pole-digital);opacity:0;transition:opacity .3s}
+.feature-card:hover::before{opacity:1}
+.feature-card-icon{width:48px;height:48px;border-radius:14px;background:rgba(124,58,237,.1);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.feature-card-icon i{color:var(--pole-digital)}
+.feature-card h4{font:700 1rem/1.3 var(--font-h);margin-bottom:10px}
+.feature-card p{font:400 .88rem/1.6 var(--font-b);color:var(--text-muted)}
+
+/* ═══ VITRINE-SPECIFIC: ADVANTAGE CALLOUT ═══ */
+.advantage-section{padding:clamp(4rem,8vw,6rem) 0;background:var(--bg-secondary);position:relative;overflow:hidden}
+.advantage-section::before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.06) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.advantage-inner{max-width:800px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.advantage-inner .adv-icon{width:80px;height:80px;border-radius:50%;background:rgba(124,58,237,.1);border:2px solid rgba(124,58,237,.25);display:flex;align-items:center;justify-content:center;margin:0 auto 24px}
+.advantage-inner .adv-icon i{color:var(--pole-digital)}
+.advantage-inner h2{font:800 clamp(1.5rem,3vw,2.2rem)/1.15 var(--font-h);margin-bottom:16px}
+.advantage-inner p{font:400 1.05rem/1.6 var(--font-b);color:var(--text-secondary);max-width:600px;margin:0 auto}
+
+/* ═══ VITRINE-SPECIFIC: TARGETS ═══ */
+.targets-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.targets-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;max-width:1100px;margin:0 auto}
+.target-card{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:16px;padding:24px 16px;text-align:center;transition:all var(--smooth)}
+.target-card:hover{border-color:rgba(124,58,237,.3);transform:translateY(-3px)}
+.target-card .tc-icon{font-size:2rem;margin-bottom:10px;display:block}
+.target-card h4{font:600 .85rem/1.3 var(--font-h);margin-bottom:6px}
+.target-card p{font:400 .75rem/1.4 var(--font-b);color:var(--text-muted)}
+
+@media(max-width:1024px){.features-grid{grid-template-columns:repeat(2,1fr)}.targets-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:768px){.features-grid,.targets-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.features-grid,.targets-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="navbar__logo"><img src="favicon.svg" alt="Arkedia 3D">ARKEDIA <span>3D</span></a>
+    <ul class="navbar__menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#solutions">Solutions</a></li>
+      <li><a href="#features">Ce qui est inclus</a></li>
+      <li><a href="#contact" class="navbar__cta">Devis Site Web</a></li>
+    </ul>
+    <button class="burger" onclick="document.getElementById('mobileNav').classList.toggle('open')"><i data-lucide="menu" style="width:24px;height:24px"></i></button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="this.parentElement.classList.remove('open')"><i data-lucide="x" style="width:22px;height:22px"></i></button>
+  <ul>
+    <li><a href="index.html" onclick="this.closest('.mobile-nav').classList.remove('open')">Accueil</a></li>
+    <li><a href="#features" onclick="this.closest('.mobile-nav').classList.remove('open')">Ce qui est inclus</a></li>
+    <li><a href="#contact" onclick="this.closest('.mobile-nav').classList.remove('open')">Devis</a></li>
+  </ul>
+</div>
+
+<!-- [1] HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="label label-digital"><span class="dot"></span> Digital & Visibilité</div>
+      <h1>VOTRE COMMERCE MÉRITE UN SITE<br><span class="text-gradient">QUI LUI RESSEMBLE.</span></h1>
+      <p class="hero-sub">Sites vitrines modernes, rapides et optimisés SEO pour les commerces, artisans et PME ivoiriennes. Notre avantage unique : l'intégration native de visites virtuelles 3D directement dans votre site.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-orange"><i data-lucide="globe" style="width:18px;height:18px"></i> Demander un Devis</a>
+        <a href="#features" class="btn btn-ghost"><i data-lucide="layers" style="width:18px;height:18px"></i> Ce qui est inclus</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="num">100%</span><span class="txt">Mobile-first</span></div>
+        <div class="hero-stat"><span class="num">SEO</span><span class="txt">Optimisé Google</span></div>
+        <div class="hero-stat"><span class="num">2-4</span><span class="txt">Semaines de livraison</span></div>
+        <div class="hero-stat"><span class="num">3D</span><span class="txt">Visite intégrée</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [2] PROBLÈME vs SOLUTION -->
+<section class="pbs-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Le constat</div>
+      <h2>Un bon business sans site web, c'est un magasin sans enseigne</h2>
+    </div>
+    <div class="pbs-grid">
+      <div class="pbs-card pbs-pain reveal rd1">
+        <h3><i data-lucide="alert-triangle" style="width:20px;height:20px;color:#f87171"></i> Le problème</h3>
+        <ul>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Pas de site = invisibilité totale sur Google</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Site amateur = perte de crédibilité</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Page Facebook seule ≠ espace professionnel</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Site lent sur mobile = clients qui partent</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Aucun moyen de se démarquer visuellement</li>
+        </ul>
+      </div>
+      <div class="pbs-card pbs-fix reveal rd2">
+        <h3><i data-lucide="check-circle" style="width:20px;height:20px;color:var(--accent)"></i> La solution Arkedia</h3>
+        <ul>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Design sur-mesure adapté à votre activité</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Rapide même sur connexion 3G/4G ivoirienne</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> SEO intégré dès la conception</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Mobile-first : 80% de vos visiteurs sont sur téléphone</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Visite virtuelle 3D intégrée nativement</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [3] CE QUI EST INCLUS — Features Grid ★ -->
+<section class="features-section" id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Tout inclus</div>
+      <h2>Un site complet, pensé pour votre business</h2>
+      <p>Chaque fonctionnalité est conçue pour convertir vos visiteurs en clients.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal rd1"><div class="feature-card-icon"><i data-lucide="palette" style="width:24px;height:24px"></i></div><h4>Design Sur-Mesure</h4><p>Pas de template générique. Un design adapté à votre identité visuelle, votre secteur et votre clientèle. Unique et mémorable.</p></div>
+      <div class="feature-card reveal rd2"><div class="feature-card-icon"><i data-lucide="zap" style="width:24px;height:24px"></i></div><h4>Performance & Rapidité</h4><p>Site rapide même sur les connexions mobiles ivoiriennes. Optimisé 3G/4G. Chaque seconde de chargement en moins = plus de clients.</p></div>
+      <div class="feature-card reveal rd3"><div class="feature-card-icon"><i data-lucide="search" style="width:24px;height:24px"></i></div><h4>SEO Intégré</h4><p>Structure optimisée pour Google dès la conception. Balises meta, titres, descriptions, maillage interne, sitemap. Vous remontez dans les résultats.</p></div>
+      <div class="feature-card reveal rd1"><div class="feature-card-icon"><i data-lucide="smartphone" style="width:24px;height:24px"></i></div><h4>Responsive Design</h4><p>Parfait sur mobile, tablette et desktop. 80% de vos visiteurs viendront depuis leur téléphone — votre site sera impeccable.</p></div>
+      <div class="feature-card reveal rd2"><div class="feature-card-icon"><i data-lucide="box" style="width:24px;height:24px"></i></div><h4>Visite Virtuelle Intégrée</h4><p>Notre exclusivité : votre visite 3D ou Google Street View intégrée directement dans votre site. L'expérience la plus immersive du marché.</p></div>
+      <div class="feature-card reveal rd3"><div class="feature-card-icon"><i data-lucide="message-circle" style="width:24px;height:24px"></i></div><h4>Contact & WhatsApp</h4><p>Bouton WhatsApp flottant, formulaire de contact, clic-to-call. Chaque visiteur peut vous joindre en un clic.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- [4] AVANTAGE UNIQUE — Visite 3D intégrée ★ -->
+<section class="advantage-section">
+  <div class="container">
+    <div class="advantage-inner reveal">
+      <div class="adv-icon"><i data-lucide="box" style="width:36px;height:36px"></i></div>
+      <h2>Notre exclusivité : la visite 3D <span class="text-gradient">directement dans votre site</span></h2>
+      <p>Aucun autre créateur de sites à Abidjan n'intègre nativement des visites virtuelles 3D, des plans d'étage interactifs et Google Street View dans ses sites vitrines. Vos visiteurs explorent votre espace sans quitter votre page. C'est la différence entre un site qui informe et un site qui immerge.</p>
+    </div>
+  </div>
+</section>
+
+<!-- [5] POUR QUI — Targets Grid ★ -->
+<section class="targets-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Pour qui</div>
+      <h2>Un site adapté à chaque activité</h2>
+    </div>
+    <div class="targets-grid reveal">
+      <div class="target-card"><span class="tc-icon">🛠️</span><h4>Artisans & Commerces</h4><p>Boulangers, coiffeurs, tailleurs, mécaniciens...</p></div>
+      <div class="target-card"><span class="tc-icon">🍽️</span><h4>Restaurants & Bars</h4><p>Menu en ligne, réservation, visite virtuelle</p></div>
+      <div class="target-card"><span class="tc-icon">💼</span><h4>Professionnels Libéraux</h4><p>Cabinets, consultants, coachs, formateurs</p></div>
+      <div class="target-card"><span class="tc-icon">🏢</span><h4>PME & Startups</h4><p>Corporate, équipe, services, témoignages</p></div>
+      <div class="target-card"><span class="tc-icon">🏨</span><h4>Hôtels & Maisons d'hôtes</h4><p>Chambres, tarifs, réservation, visite 3D</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- [6] STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Impact</div><h2>Un site professionnel en chiffres</h2></div>
+    <div class="stats-grid">
+      <div class="stat-card reveal rd1"><div class="stat-num">80%</div><div class="stat-txt">Des visiteurs viennent depuis un mobile — votre site sera parfait</div></div>
+      <div class="stat-card reveal rd2"><div class="stat-num">+53%</div><div class="stat-txt">Des visiteurs quittent un site qui met plus de 3s à charger</div></div>
+      <div class="stat-card reveal rd3"><div class="stat-num">2-4</div><div class="stat-txt">Semaines entre le brief et la mise en ligne</div></div>
+      <div class="stat-card reveal rd4"><div class="stat-num">3D</div><div class="stat-txt">Visite virtuelle intégrée — notre exclusivité</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- [7] PROCESS -->
+<section class="process-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Comment ça marche</div><h2>Votre site en 4 étapes simples</h2></div>
+    <div class="process-grid reveal">
+      <div class="process-step"><div class="step-num">01</div><h4>Brief</h4><p>On discute de vos besoins, votre activité, vos objectifs. Vous nous montrez ce qui vous plaît.</p></div>
+      <div class="process-step"><div class="step-num">02</div><h4>Maquette</h4><p>On vous présente le design. Vous validez ou on ajuste jusqu'à ce que ce soit parfait.</p></div>
+      <div class="process-step"><div class="step-num">03</div><h4>Développement</h4><p>Création du site avec tous les contenus : textes, photos, visite virtuelle, formulaires.</p></div>
+      <div class="process-step"><div class="step-num">04</div><h4>Mise en ligne</h4><p>Publication sur votre domaine. Formation rapide pour les mises à jour simples.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- [8] UPSELL -->
+<section class="combo-section">
+  <div class="container">
+    <div class="combo-inner reveal">
+      <div class="overline" style="color:var(--pole-digital);font:600 .72rem/1 var(--font-h);letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px">Le pack digital complet</div>
+      <h2>Site + Google + <span class="text-gradient">Visite 3D</span></h2>
+      <p>Le trio qui transforme un commerce invisible en référence locale. Votre vitrine physique et digitale parfaitement alignées.</p>
+      <div class="combo-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="combo-item"><i data-lucide="globe" style="width:28px;height:28px"></i><h4>Site Vitrine</h4><p>Design sur-mesure + SEO</p></div>
+        <div class="combo-item"><i data-lucide="map-pin" style="width:28px;height:28px"></i><h4>Google Maps</h4><p>Street View + fiche optimisée</p></div>
+        <div class="combo-item"><i data-lucide="box" style="width:28px;height:28px"></i><h4>Visite 3D</h4><p>Immersion 8K intégrée</p></div>
+      </div>
+      <a href="#contact" class="btn btn-orange"><i data-lucide="zap" style="width:18px;height:18px"></i> Devis Pack Digital Complet</a>
+      <p style="margin-top:16px;font-size:.82rem;color:var(--text-muted)">Voir aussi : <a href="visibilite-google-gmb-gsv.html" style="color:var(--accent)">Visibilité Google</a> · <a href="visites-virtuelles-3d.html" style="color:var(--accent)">Visites Virtuelles 3D</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- [9] TESTIMONIALS -->
+<section class="testi-section">
+  <div class="container"><div class="section-header reveal"><div class="overline">Témoignages</div><h2>Ils ont leur site pro grâce à Arkedia</h2></div></div>
+  <div class="testi-scroll">
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Notre site avec la visite virtuelle intégrée impressionne tous nos clients. On reçoit des demandes de devis directement depuis le site, même la nuit.</div><div class="testi-author"><div class="testi-avatar">AP</div><div><div class="testi-name">Agence Prestige CI</div><div class="testi-role">Immobilier</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">En 3 semaines, on est passé de zéro présence en ligne à un site professionnel avec menu, réservation et visite 360°. Le résultat est bluffant.</div><div class="testi-author"><div class="testi-avatar">GB</div><div><div class="testi-name">Le Gourmet Babi</div><div class="testi-role">Restauration</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Le site charge en moins de 2 secondes même en 3G. Mes clients à Adjamé et Abobo n'ont aucun problème pour le consulter. C'était ma priorité.</div><div class="testi-author"><div class="testi-avatar">TC</div><div><div class="testi-name">Tailleur Concept</div><div class="testi-role">Artisanat</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Le bouton WhatsApp flottant génère plus de contacts que notre page Facebook. Avoir un vrai site pro a changé la perception de notre cabinet.</div><div class="testi-author"><div class="testi-avatar">CA</div><div><div class="testi-name">Cabinet Avenir</div><div class="testi-role">Consulting</div></div></div></div>
+    <!-- Duplication -->
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Notre site avec la visite virtuelle intégrée impressionne tous nos clients. On reçoit des demandes de devis directement depuis le site, même la nuit.</div><div class="testi-author"><div class="testi-avatar">AP</div><div><div class="testi-name">Agence Prestige CI</div><div class="testi-role">Immobilier</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">En 3 semaines, on est passé de zéro présence en ligne à un site professionnel avec menu, réservation et visite 360°. Le résultat est bluffant.</div><div class="testi-author"><div class="testi-avatar">GB</div><div><div class="testi-name">Le Gourmet Babi</div><div class="testi-role">Restauration</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Le site charge en moins de 2 secondes même en 3G. Mes clients à Adjamé et Abobo n'ont aucun problème pour le consulter. C'était ma priorité.</div><div class="testi-author"><div class="testi-avatar">TC</div><div><div class="testi-name">Tailleur Concept</div><div class="testi-role">Artisanat</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Le bouton WhatsApp flottant génère plus de contacts que notre page Facebook. Avoir un vrai site pro a changé la perception de notre cabinet.</div><div class="testi-author"><div class="testi-avatar">CA</div><div><div class="testi-name">Cabinet Avenir</div><div class="testi-role">Consulting</div></div></div></div>
+  </div>
+</section>
+
+<!-- [10] FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Questions fréquentes</div><h2>Tout savoir sur la création de site</h2></div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q">Combien coûte un site vitrine ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Nos sites vitrines démarrent à un tarif accessible pour les commerces et artisans. Le prix varie selon le nombre de pages, les fonctionnalités et l'intégration de visite virtuelle. Devis gratuit sous 24h.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Combien de temps pour créer mon site ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Comptez 2 à 4 semaines entre le brief initial et la mise en ligne, selon la complexité du projet et la rapidité de vos retours.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Puis-je modifier le contenu moi-même ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Oui. Nous vous formons à la prise en main du CMS pour les modifications courantes : textes, photos, horaires, tarifs. Vous êtes autonome.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Le site inclut-il un nom de domaine et l'hébergement ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Nous vous conseillons sur le choix du domaine (.ci, .com) et mettons en place l'hébergement. Les frais annuels de domaine et hébergement sont à votre charge (quelques milliers de FCFA par an).</div></div></div>
+      <div class="faq-item"><button class="faq-q">Peut-on ajouter la visite virtuelle plus tard ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Absolument. Le site est conçu pour intégrer facilement une visite virtuelle 3D ou Google Street View quand vous serez prêt. L'emplacement est prévu dès la maquette.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- [11] CTA + FORM -->
+<section class="cta-section" id="contact">
+  <div class="cta-inner">
+    <h2>Votre site professionnel, <span class="text-gradient">prêt en 2 semaines</span></h2>
+    <p>Devis gratuit sous 24h. Design sur-mesure. Mobile-first.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
+      <a href="https://wa.me/2250700342826" target="_blank" class="btn btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 01-5.39-1.586l-.377-.232-3.91 1.31 1.31-3.91-.232-.377A9.94 9.94 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg> WhatsApp Direct</a>
+    </div>
+    <div class="contact-form reveal">
+      <h3>Décrivez votre projet de site web</h3>
+      <form action="contact.php" method="POST">
+        <div class="form-grid">
+          <div class="form-group"><label>Nom & Prénom</label><input type="text" name="nom" placeholder="Votre nom complet" required></div>
+          <div class="form-group"><label>Nom du commerce / activité</label><input type="text" name="entreprise" placeholder="Ex: Restaurant Le Gourmet, Cabinet X..."></div>
+          <div class="form-group"><label>Téléphone</label><input type="tel" name="telephone" placeholder="+225 07 00 34 2826" required></div>
+          <div class="form-group"><label>Type d'activité</label><select name="type_projet"><option value="Commerce">Commerce / Boutique</option><option value="Restaurant">Restaurant / Bar</option><option value="Artisan">Artisan</option><option value="Professionnel">Professionnel libéral</option><option value="PME">PME / Startup</option><option value="Hôtel">Hôtel / Maison d'hôtes</option><option value="Autre">Autre</option></select></div>
+          <div class="form-group form-full"><label>Avez-vous déjà un site web ?</label><input type="text" name="localisation" placeholder="Lien vers votre site actuel (ou 'non')"></div>
+          <div class="form-group form-full"><label>Décrivez votre besoin</label><textarea name="message" rows="4" placeholder="Nombre de pages souhaité, fonctionnalités, exemples de sites que vous aimez, visite 3D souhaitée..." required></textarea></div>
+          <div class="form-full"><button type="submit" class="contact-submit">DEMANDER MON DEVIS SITE WEB</button></div>
+        </div>
+      </form>
+      <div class="form-ps">🔒 Devis gratuit sous 24h. Aucun engagement.<br>🎁 <strong>Offre : -15% si combiné avec Visibilité Google ou Visite 3D.</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col"><div class="footer-brand"><img src="favicon.svg" alt="Logo">ARKEDIA<span>3D</span></div><p style="font-size:.88rem">Donnez une nouvelle dimension à vos espaces.</p></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="/cdn-cgi/l/email-protection#6e0d01001a0f0d1a2e0f1c050b0a070f5d0a400d07"><span class="__cf_email__" data-cfemail="1a7975746e7b796e5a7b68717f7e737b297e347973">[email&#160;protected]</span></a></li><li>+225 07 00 34 2826</li><li>Abidjan, Côte d'Ivoire</li></ul></div>
+    <div class="footer-col"><h4>Pôle Digital</h4><ul><li><a href="visibilite-google-gmb-gsv.html">Visibilité Google</a></li><li><a href="#">Création Site Vitrine</a></li><li><a href="#">Transport 360°</a></li><li><a href="#contact">Devis</a></li></ul></div>
+    <div class="footer-col"><h4>Suivez-nous</h4><div class="social-row"><a href="https://www.linkedin.com/company/arkedia3d/" target="_blank"><i data-lucide="linkedin" style="width:16px;height:16px"></i></a><a href="https://www.instagram.com/arkedia3d/" target="_blank"><i data-lucide="instagram" style="width:16px;height:16px"></i></a><a href="#"><i data-lucide="facebook" style="width:16px;height:16px"></i></a><a href="https://www.tiktok.com/@arkedia3d4/" target="_blank"><i data-lucide="music" style="width:16px;height:16px"></i></a></div></div>
+  </div>
+  <div class="copyright">&copy; 2025 ARKEDIA 3D — Tous droits réservés. · <a href="#" style="color:var(--accent)">Mentions légales</a> · <a href="#" style="color:var(--accent)">CGV</a></div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/2250700342826" target="_blank" class="wa-float"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 01-5.39-1.586l-.377-.232-3.91 1.31 1.31-3.91-.232-.377A9.94 9.94 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+
+<!-- SCRIPTS -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+try{lucide.createIcons()}catch(e){}
+const navbar=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{navbar.classList.toggle('scrolled',window.scrollY>40)});
+const obs=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('visible')})},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.querySelectorAll('.faq-q').forEach(btn=>{btn.addEventListener('click',()=>{const w=btn.classList.contains('open');document.querySele

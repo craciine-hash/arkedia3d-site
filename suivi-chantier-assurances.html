@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suivi de Chantier 3D & Assurances | ARKEDIA 3D — Documentation BTP Abidjan</title>
+<meta name="description" content="Suivi de chantier 3D à Abidjan. Documentation 360° périodique, comparatif plans vs réalité, dossiers preuves pour litiges et assurances. Scans horodatés et géolocalisés.">
+<meta name="keywords" content="suivi chantier 3D abidjan, documentation construction 360, expertise bâtiment côte d'ivoire, constat 3D litiges, scan chantier horodaté">
+<meta property="og:title" content="Suivi de Chantier & Assurances — ARKEDIA 3D">
+<meta property="og:description" content="Votre chantier documenté à chaque étape. Preuves 3D irréfutables pour le suivi, les réceptions et les litiges.">
+<meta property="og:url" content="https://www.arkedia3d.ci/suivi-chantier-assurances">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+
+
+/*=============================================
+  ARKEDIA 3D — PHOTO & VIDÉO PROFESSIONNELLE
+  Design System v3 · White Label
+=============================================*/
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg-primary:#050d1a;--bg-secondary:#0a1628;--bg-tertiary:#0f1f35;--bg-surface:#142a45;
+  --accent:#00F5FF;--accent-glow:rgba(0,245,255,0.15);
+  --accent-gradient:linear-gradient(135deg,#00F5FF 0%,#0080FF 100%);
+  --orange-gradient:linear-gradient(135deg,#F59E0B,#F97316,#FB923C);
+  --pole-immersion:#00F5FF;--pole-construction:#FF6B35;--pole-digital:#7C3AED;
+  --text-primary:#ffffff;--text-secondary:#b8c5d4;--text-muted:#6b7b8d;
+  --glass-card:rgba(20,30,50,0.7);--glass-blur:blur(10px);
+  --glass-border:rgba(255,255,255,0.08);--glass-hover:rgba(0,245,255,0.3);
+  --shadow-lg:0 20px 60px rgba(0,0,0,0.5);--shadow-glow:0 0 20px rgba(0,245,255,0.2);
+  --font-h:'Sora',sans-serif;--font-b:'DM Sans',sans-serif;
+  --ease:.3s ease;--smooth:.4s cubic-bezier(.4,0,.2,1);
+  --red-card:rgba(220,38,38,0.08);--red-border:rgba(220,38,38,0.25);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--bg-primary);color:var(--text-secondary);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.7}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+::selection{background:var(--accent);color:var(--bg-primary)}
+.container{max-width:1280px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+h1,h2,h3,h4,h5{font-family:var(--font-h);color:var(--text-primary);font-weight:700}
+
+/* ═══ GLASS ═══ */
+.glass-card{background:var(--glass-card);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);border-radius:20px;padding:clamp(1.5rem,3vw,2.5rem);transition:transform var(--smooth),box-shadow var(--smooth),border-color var(--smooth);position:relative;overflow:hidden}
+.glass-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--glass-hover)}
+.glass-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);opacity:0;transition:opacity .3s}
+.glass-card:hover::before{opacity:1}
+.text-gradient{background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.label{display:inline-flex;align-items:center;gap:8px;font:600 .72rem/1 var(--font-h);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);padding:8px 18px;border-radius:50px;border:1px solid rgba(0,245,255,.2);background:var(--accent-glow)}
+.dot{width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulseDot 2s ease infinite;box-shadow:0 0 8px var(--accent)}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.5)}}
+
+/* ═══ BUTTONS ═══ */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;font:600 .85rem/1 var(--font-h);border-radius:12px;cursor:pointer;transition:all var(--smooth);border:none;letter-spacing:.02em}
+.btn-orange{background:var(--orange-gradient);color:var(--bg-primary);box-shadow:0 4px 25px rgba(249,115,22,.3)}
+.btn-orange:hover{box-shadow:0 8px 40px rgba(249,115,22,.45);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+.btn-ghost:hover{background:var(--accent-glow);box-shadow:var(--shadow-glow);transform:translateY(-2px)}
+.btn-outline{background:transparent;border:1.5px solid var(--glass-border);color:var(--text-primary)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-glow)}
+.btn-whatsapp{background:#25D366;color:#fff;box-shadow:0 4px 20px rgba(37,211,102,.3)}
+.btn-whatsapp:hover{box-shadow:0 8px 30px rgba(37,211,102,.5);transform:translateY(-2px)}
+
+/* ═══ SECTION HEADER ═══ */
+.section-header{text-align:center;margin-bottom:56px}
+.section-header .overline{font:600 .72rem/1 var(--font-h);letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.section-header h2{font:700 clamp(1.75rem,3.5vw,2.8rem)/1.15 var(--font-h);letter-spacing:-.02em;margin-bottom:14px}
+.section-header p{font:400 clamp(.95rem,1.5vw,1.15rem)/1.6 var(--font-b);color:var(--text-secondary);max-width:580px;margin:0 auto}
+
+/* ═══ NAVBAR ═══ */
+.navbar{position:fixed;top:0;width:100%;z-index:100;background:rgba(5,13,26,.6);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--glass-border);transition:all .3s}
+.navbar.scrolled{background:rgba(5,13,26,.95)}
+.navbar .container{display:flex;align-items:center;justify-content:space-between;height:72px}
+.navbar__logo{font:700 1.3rem/1 var(--font-h);letter-spacing:.05em;display:flex;align-items:center;gap:10px;color:var(--text-primary)}
+.navbar__logo span{color:var(--accent)}
+.navbar__logo img{height:32px;width:auto}
+.navbar__menu{display:flex;align-items:center;gap:2rem;list-style:none}
+.navbar__menu a{font:500 .9rem/1 var(--font-b);color:var(--text-secondary);transition:color .2s}
+.navbar__menu a:hover{color:var(--accent)}
+.navbar__cta{background:var(--orange-gradient)!important;color:var(--bg-primary)!important;font-weight:600!important;padding:10px 22px;border-radius:10px;font-size:.85rem!important}
+.burger{display:none;cursor:pointer;background:none;border:none;color:var(--text-primary)}
+.mobile-nav{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--bg-secondary);backdrop-filter:blur(20px);padding:80px 24px;z-index:999;transition:.4s cubic-bezier(.4,0,.2,1);border-left:1px solid var(--glass-border)}
+.mobile-nav.open{right:0}
+.mobile-nav ul{list-style:none;display:flex;flex-direction:column;gap:24px}
+.mobile-nav a{font:500 1.05rem/1 var(--font-b);color:var(--text-secondary)}
+.mobile-close{position:absolute;top:20px;right:20px;cursor:pointer;color:var(--text-muted);background:none;border:none}
+
+/* ═══ HERO ═══ */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 50% 0%,rgba(0,245,255,.06) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 80% 70%,rgba(0,128,255,.04) 0%,transparent 50%);pointer-events:none}
+.hero::after{content:'';position:absolute;left:0;width:100%;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.2;z-index:1;animation:scanLine 5s ease infinite}
+@keyframes scanLine{0%{top:15%;opacity:0}10%{opacity:.25}90%{opacity:.25}100%{top:85%;opacity:0}}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,245,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,245,255,.03) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.hero .container{position:relative;z-index:2}
+.hero-content{max-width:760px}
+.hero h1{font:800 clamp(2.2rem,5vw,3.8rem)/1.05 var(--font-h);letter-spacing:-.03em;text-transform:uppercase;margin:20px 0}
+.hero-sub{font:400 clamp(1rem,2vw,1.2rem)/1.6 var(--font-b);color:var(--text-secondary);max-width:580px;margin-bottom:32px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.hero-stats{display:flex;gap:40px;flex-wrap:wrap}
+.hero-stat .num{font:800 2rem/1 var(--font-h);color:var(--accent)}
+.hero-stat .txt{font:400 .78rem/1 var(--font-b);color:var(--text-muted);margin-top:6px;text-transform:uppercase;letter-spacing:.08em}
+
+/* ═══ PROBLEM vs SOLUTION ═══ */
+.pbs-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.pbs-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:0 auto}
+.pbs-card{border-radius:20px;padding:36px 32px}
+.pbs-pain{background:var(--red-card);border:1px solid var(--red-border)}
+.pbs-pain h3{color:#f87171}
+.pbs-fix{background:var(--accent-glow);border:1px solid rgba(0,245,255,.25);transform:scale(1.03)}
+.pbs-fix h3{color:var(--accent)}
+.pbs-card h3{font:700 1.15rem/1.3 var(--font-h);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.pbs-card ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.pbs-card li{font:400 .92rem/1.5 var(--font-b);display:flex;align-items:flex-start;gap:10px}
+.pbs-card li i{flex-shrink:0;margin-top:3px}
+
+/* ═══ PRESTATIONS (Split alternating) ═══ */
+.presta-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.presta-row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1100px;margin:0 auto;padding:40px 0}
+.presta-row:not(:last-child){border-bottom:1px solid var(--glass-border)}
+.presta-row.reverse .presta-visual{order:-1}
+.presta-visual{border-radius:16px;overflow:hidden;border:1px solid var(--glass-border);background:var(--bg-tertiary);aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+.presta-visual-placeholder{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--text-muted);font:400 .82rem/1.4 var(--font-b);text-align:center;padding:20px}
+.presta-visual-placeholder i{color:var(--accent);opacity:.5}
+.presta-text .pt-label{font:600 .68rem/1 var(--font-h);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.presta-text h3{font:700 clamp(1.2rem,2.5vw,1.6rem)/1.2 var(--font-h);margin-bottom:14px}
+.presta-text p{font:400 .95rem/1.65 var(--font-b);color:var(--text-secondary);margin-bottom:16px}
+.presta-text .pt-highlight{font:500 .88rem/1.5 var(--font-b);color:var(--accent);display:flex;align-items:center;gap:8px}
+
+/* ═══ GALLERY ═══ */
+.gallery-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.gallery-filters{display:flex;justify-content:center;gap:8px;margin-bottom:40px;flex-wrap:wrap}
+.gal-btn{padding:10px 22px;border-radius:50px;font:600 .8rem/1 var(--font-h);cursor:pointer;border:1px solid var(--glass-border);color:var(--text-muted);background:transparent;transition:all var(--ease);letter-spacing:.04em;text-transform:uppercase}
+.gal-btn:hover{border-color:var(--accent);color:var(--accent)}
+.gal-btn.active{background:var(--accent-gradient);color:var(--bg-primary);border-color:transparent}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:0 auto}
+.gal-item{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--bg-tertiary);border:1px solid var(--glass-border);position:relative;cursor:pointer;transition:all var(--smooth)}
+.gal-item:hover{transform:scale(1.03);box-shadow:var(--shadow-lg);border-color:var(--glass-hover)}
+.gal-item-inner{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-muted);font:400 .8rem/1.3 var(--font-b);text-align:center;padding:16px}
+.gal-item-inner i{color:var(--accent);opacity:.4}
+.gal-overlay{position:absolute;bottom:0;left:0;right:0;padding:14px 16px;background:linear-gradient(transparent,rgba(5,13,26,.85));opacity:0;transition:opacity .3s}
+.gal-item:hover .gal-overlay{opacity:1}
+.gal-overlay span{font:600 .75rem/1 var(--font-h);color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.gal-overlay p{font:400 .82rem/1.3 var(--font-b);color:var(--text-secondary);margin-top:4px}
+.gallery-more{text-align:center;margin-top:32px}
+
+/* ═══ SECTORS ACCORDION ═══ */
+.sectors-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.sectors-list{max-width:800px;margin:0 auto}
+.sector-item{border-bottom:1px solid var(--glass-border)}
+.sector-trigger{width:100%;text-align:left;padding:22px 0;cursor:pointer;background:none;border:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sector-trigger h4{font:600 1rem/1.3 var(--font-h);color:var(--text-secondary);transition:color .3s}
+.sector-trigger i{color:var(--text-muted);transition:transform .3s,color .3s;flex-shrink:0}
+.sector-item.active .sector-trigger h4{color:var(--accent)}
+.sector-item.active .sector-trigger i{transform:rotate(180deg);color:var(--accent)}
+.sector-body{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.4,0,.2,1)}
+.sector-body-inner{padding:0 0 20px}
+.sector-body p{font:400 .9rem/1.6 var(--font-b);color:var(--text-muted)}
+
+/* ═══ STATS ═══ */
+.stats-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary);position:relative;overflow:hidden}
+.stats-section::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(0,245,255,.05) 0%,transparent 70%);bottom:-200px;right:-100px;pointer-events:none}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1000px;margin:0 auto}
+.stat-card{text-align:center;padding:36px 20px;border-radius:20px;background:var(--glass-card);border:1px solid var(--glass-border);transition:all var(--smooth)}
+.stat-card:hover{border-color:var(--glass-hover);transform:translateY(-3px)}
+.stat-num{font:800 2.6rem/1 var(--font-h);background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px}
+.stat-txt{font:400 .85rem/1.5 var(--font-b);color:var(--text-muted)}
+
+/* ═══ PROCESS ═══ */
+.process-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px;margin:0 auto;position:relative}
+.process-grid::before{content:'';position:absolute;top:40px;left:calc(12.5% + 10px);right:calc(12.5% + 10px);height:2px;background:linear-gradient(90deg,transparent,rgba(0,245,255,.25),rgba(0,245,255,.25),transparent)}
+.process-step{text-align:center;position:relative;z-index:1}
+.step-num{width:80px;height:80px;border-radius:50%;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font:800 1.6rem/1 var(--font-h);color:var(--accent);background:var(--bg-primary);border:2px solid rgba(0,245,255,.25);box-shadow:0 0 30px rgba(0,245,255,.08)}
+.process-step h4{font:600 .95rem/1.3 var(--font-h);margin-bottom:8px}
+.process-step p{font:400 .82rem/1.55 var(--font-b);color:var(--text-muted);max-width:220px;margin:0 auto}
+
+/* ═══ UPSELL COMBO ═══ */
+.combo-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary);position:relative;overflow:hidden}
+.combo-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 50%,rgba(249,115,22,.04) 0%,transparent 70%);pointer-events:none}
+.combo-inner{max-width:900px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.combo-inner h2{font:800 clamp(1.6rem,3.5vw,2.4rem)/1.15 var(--font-h);margin-bottom:16px}
+.combo-inner>p{font:400 1.05rem/1.6 var(--font-b);color:var(--text-secondary);max-width:600px;margin:0 auto 32px}
+.combo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:32px}
+.combo-item{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:16px;padding:24px 16px;text-align:center;transition:all var(--smooth)}
+.combo-item:hover{border-color:var(--glass-hover);transform:translateY(-3px)}
+.combo-item i{color:var(--accent);margin-bottom:12px}
+.combo-item h4{font:600 .88rem/1.3 var(--font-h);margin-bottom:6px}
+.combo-item p{font:400 .78rem/1.4 var(--font-b);color:var(--text-muted)}
+
+/* ═══ TESTIMONIALS ═══ */
+.testi-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary);overflow:hidden}
+.testi-scroll{display:flex;gap:24px;animation:scrollTesti 30s linear infinite;width:max-content}
+.testi-card{width:380px;flex-shrink:0;background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:28px}
+.testi-stars{color:#F59E0B;font-size:.85rem;margin-bottom:12px;letter-spacing:2px}
+.testi-quote{font:400 .95rem/1.6 var(--font-b);color:var(--text-secondary);font-style:italic;margin-bottom:18px;padding-left:16px;border-left:2px solid var(--accent)}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--accent-gradient);display:flex;align-items:center;justify-content:center;font:700 .85rem/1 var(--font-h);color:var(--bg-primary)}
+.testi-name{font:600 .88rem/1.2 var(--font-h);color:var(--text-primary)}
+.testi-role{font:400 .75rem/1 var(--font-b);color:var(--text-muted)}
+@keyframes scrollTesti{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ═══ FAQ ═══ */
+.faq-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--glass-border)}
+.faq-q{width:100%;text-align:left;padding:22px 0;cursor:pointer;background:none;border:none;color:var(--text-primary);font:600 .95rem/1.4 var(--font-h);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq-q i{width:18px;height:18px;color:var(--accent);transition:transform .3s;flex-shrink:0}
+.faq-q.open i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1)}
+.faq-a-inner{padding:0 0 22px;font:400 .9rem/1.7 var(--font-b);color:var(--text-muted)}
+
+/* ═══ CTA + FORM ═══ */
+.cta-section{padding:clamp(5rem,10vw,8rem) 0;position:relative;overflow:hidden}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 100%,rgba(0,245,255,.07) 0%,transparent 70%);pointer-events:none}
+.cta-inner{max-width:800px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-inner h2{font:800 clamp(1.8rem,4vw,2.8rem)/1.1 var(--font-h);margin-bottom:16px}
+.cta-inner>p{font:400 1.05rem/1.6 var(--font-b);color:var(--text-secondary);max-width:520px;margin:0 auto 36px}
+.contact-form{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:36px;margin-top:40px;text-align:left}
+.contact-form h3{font:700 1.2rem/1.3 var(--font-h);margin-bottom:24px;text-align:center}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-full{grid-column:span 2}
+.form-group label{display:block;font:500 .82rem/1 var(--font-b);color:var(--text-secondary);margin-bottom:6px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;background:rgba(15,23,42,.5);border:1px solid var(--glass-border);border-radius:10px;color:var(--text-primary);font:400 .9rem/1.4 var(--font-b);outline:none;transition:border-color .2s}
+.form-group input::placeholder,.form-group textarea::placeholder{color:var(--text-muted)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent)}
+.form-group select{appearance:none}
+.contact-submit{width:100%;padding:16px;background:var(--orange-gradient);color:var(--bg-primary);font:700 .95rem/1 var(--font-h);border:none;border-radius:12px;cursor:pointer;transition:all .3s;margin-top:8px}
+.contact-submit:hover{box-shadow:0 8px 30px rgba(249,115,22,.4);transform:translateY(-2px)}
+.form-ps{text-align:center;font:400 .78rem/1.4 var(--font-b);color:var(--text-muted);margin-top:12px}
+
+/* ═══ FOOTER ═══ */
+footer{background:#020c1b;padding:56px 0 0;color:var(--text-muted)}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px;max-width:1280px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.footer-brand{font:700 1.35rem/1 var(--font-h);color:var(--text-primary);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer-brand span{color:var(--accent)}
+.footer-brand img{height:28px}
+.footer-col h4{font:600 .9rem/1 var(--font-h);color:var(--text-primary);margin-bottom:18px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:10px;font-size:.88rem}
+.footer-col a:hover{color:var(--accent)}
+.social-row{display:flex;gap:10px}
+.social-row a{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;border:1px solid var(--glass-border);transition:all .3s}
+.social-row a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-glow)}
+.copyright{text-align:center;margin-top:48px;padding:20px;border-top:1px solid var(--glass-border);font-size:.8rem}
+.wa-float{position:fixed;bottom:28px;right:28px;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:1000;transition:transform .3s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.rd1{transition-delay:.1s}.rd2{transition-delay:.2s}.rd3{transition-delay:.3s}.rd4{transition-delay:.4s}
+@keyframes fallbackReveal{to{opacity:1;transform:translateY(0)}}
+.reveal{animation:fallbackReveal .8s ease 2s forwards}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:1024px){.pbs-grid{grid-template-columns:1fr}.presta-row{grid-template-columns:1fr;gap:24px}.presta-row.reverse .presta-visual{order:0}.gallery-grid{grid-template-columns:repeat(2,1fr)}.stats-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr);gap:40px 20px}.process-grid::before{display:none}.combo-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.navbar__menu{display:none}.burger{display:block}.hero{padding:100px 0 60px}.hero-stats{gap:20px}.gallery-grid{grid-template-columns:1fr}.stats-grid,.combo-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-full{grid-column:span 1}.pbs-fix{transform:scale(1)}}
+
+
+/* ═══ BIM-SPECIFIC: POLE CONSTRUCTION LABEL ═══ */
+.label-construction{border-color:rgba(255,107,53,.25);color:var(--pole-construction);background:rgba(255,107,53,.1)}
+.label-construction .dot{background:var(--pole-construction);box-shadow:0 0 8px var(--pole-construction)}
+
+/* ═══ BIM-SPECIFIC: PROCESS EXPLAINER (4 steps visual) ═══ */
+.explainer-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.explainer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px;margin:0 auto;position:relative}
+.explainer-grid::before{content:'';position:absolute;top:40px;left:calc(12.5% + 10px);right:calc(12.5% + 10px);height:2px;background:linear-gradient(90deg,transparent,rgba(255,107,53,.3),rgba(255,107,53,.3),transparent)}
+.explainer-step{text-align:center;position:relative;z-index:1}
+.explainer-num{width:80px;height:80px;border-radius:50%;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;background:var(--bg-secondary);border:2px solid rgba(255,107,53,.3);box-shadow:0 0 25px rgba(255,107,53,.08)}
+.explainer-num i{color:var(--pole-construction)}
+.explainer-step h4{font:600 .95rem/1.3 var(--font-h);margin-bottom:8px}
+.explainer-step p{font:400 .82rem/1.55 var(--font-b);color:var(--text-muted);max-width:220px;margin:0 auto}
+
+/* ═══ BIM-SPECIFIC: LIVRABLES TABLE ═══ */
+.livrables-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.livrables-table{max-width:900px;margin:0 auto;border:1px solid var(--glass-border);border-radius:20px;overflow:hidden}
+.livr-row{display:grid;grid-template-columns:1.2fr 1fr 1.5fr;padding:16px 24px;border-bottom:1px solid var(--glass-border);align-items:center;transition:background .2s}
+.livr-row:last-child{border-bottom:none}
+.livr-row:hover{background:rgba(255,255,255,.02)}
+.livr-header{background:var(--glass-card);font:600 .75rem/1 var(--font-h);color:var(--text-muted);text-transform:uppercase;letter-spacing:.1em}
+.livr-header:hover{background:var(--glass-card)}
+.livr-cell{font:400 .88rem/1.4 var(--font-b);color:var(--text-secondary)}
+.livr-cell:first-child{font-weight:600;color:var(--text-primary)}
+.livr-cell code{background:rgba(0,245,255,.1);color:var(--accent);padding:2px 8px;border-radius:4px;font-size:.8rem}
+
+/* ═══ BIM-SPECIFIC: CAS D'USAGE CARDS ═══ */
+.usecases-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.usecases-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1100px;margin:0 auto}
+.usecase-card{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:28px 24px;transition:all var(--smooth)}
+.usecase-card:hover{border-color:rgba(255,107,53,.3);transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.usecase-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--pole-construction);opacity:0;transition:opacity .3s}
+.usecase-card:hover::before{opacity:1}
+.usecase-card .uc-icon{font-size:2rem;margin-bottom:14px;display:block}
+.usecase-card h4{font:700 1rem/1.3 var(--font-h);margin-bottom:10px}
+.usecase-card p{font:400 .88rem/1.6 var(--font-b);color:var(--text-muted)}
+
+/* ═══ BIM-SPECIFIC: COMPATIBLE SOFTWARE ═══ */
+.compat-section{padding:clamp(3rem,6vw,5rem) 0;background:var(--bg-secondary)}
+.compat-logos{display:flex;justify-content:center;gap:clamp(24px,4vw,48px);flex-wrap:wrap;align-items:center}
+.compat-logo{font:700 .95rem/1 var(--font-h);color:var(--text-muted);opacity:.6;transition:opacity .3s}
+.compat-logo:hover{opacity:1;color:var(--text-primary)}
+
+@media(max-width:1024px){.explainer-grid{grid-template-columns:repeat(2,1fr);gap:40px 20px}.explainer-grid::before{display:none}.usecases-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.livr-row{grid-template-columns:1fr;gap:4px;padding:14px 16px}.livr-header{display:none}.livr-cell:first-child::before{content:attr(data-label);display:block;font:600 .68rem/1 var(--font-h);color:var(--text-muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}.usecases-grid,.explainer-grid{grid-template-columns:1fr}}
+
+
+/* ═══ CHANTIER-SPECIFIC: TARGET PROFILES ═══ */
+.profiles-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.profiles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:0 auto}
+.profile-card{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:16px;padding:24px 20px;display:flex;align-items:flex-start;gap:14px;transition:all var(--smooth)}
+.profile-card:hover{border-color:rgba(255,107,53,.3);transform:translateY(-3px)}
+.profile-icon{width:44px;height:44px;border-radius:12px;background:rgba(255,107,53,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.profile-icon i{color:var(--pole-construction)}
+.profile-card h4{font:600 .9rem/1.3 var(--font-h);margin-bottom:4px}
+.profile-card p{font:400 .8rem/1.5 var(--font-b);color:var(--text-muted)}
+
+/* ═══ CHANTIER-SPECIFIC: TIMELINE VISUAL ═══ */
+.timeline-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.timeline{max-width:800px;margin:0 auto;position:relative;padding-left:40px}
+.timeline::before{content:'';position:absolute;left:15px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,rgba(255,107,53,.4),rgba(0,245,255,.3))}
+.timeline-item{position:relative;padding-bottom:40px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-dot{position:absolute;left:-33px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--pole-construction);border:3px solid var(--bg-secondary);box-shadow:0 0 12px rgba(255,107,53,.3)}
+.timeline-item h4{font:600 1rem/1.3 var(--font-h);margin-bottom:6px;color:var(--pole-construction)}
+.timeline-item p{font:400 .9rem/1.6 var(--font-b);color:var(--text-muted)}
+
+/* ═══ CHANTIER-SPECIFIC: LIVRABLES COMPACT ═══ */
+.deliverables-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.deliverables-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;margin:0 auto}
+.deliv-card{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:16px;padding:24px 20px;text-align:center;transition:all var(--smooth)}
+.deliv-card:hover{border-color:var(--glass-hover);transform:translateY(-3px)}
+.deliv-card i{color:var(--accent);margin-bottom:12px}
+.deliv-card h4{font:600 .9rem/1.3 var(--font-h);margin-bottom:6px}
+.deliv-card p{font:400 .78rem/1.4 var(--font-b);color:var(--text-muted)}
+.deliv-card code{background:rgba(0,245,255,.1);color:var(--accent);padding:2px 8px;border-radius:4px;font-size:.72rem}
+
+@media(max-width:1024px){.profiles-grid{grid-template-columns:repeat(2,1fr)}.deliverables-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.profiles-grid,.deliverables-grid{grid-template-columns:1fr}.timeline{padding-left:32px}.timeline-dot{left:-25px}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="navbar__logo"><img src="favicon.svg" alt="Arkedia 3D">ARKEDIA <span>3D</span></a>
+    <ul class="navbar__menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#solutions">Solutions</a></li>
+      <li><a href="#prestations">Prestations</a></li>
+      <li><a href="#contact" class="navbar__cta">Devis Gratuit</a></li>
+    </ul>
+    <button class="burger" onclick="document.getElementById('mobileNav').classList.toggle('open')"><i data-lucide="menu" style="width:24px;height:24px"></i></button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="this.parentElement.classList.remove('open')"><i data-lucide="x" style="width:22px;height:22px"></i></button>
+  <ul>
+    <li><a href="index.html" onclick="this.closest('.mobile-nav').classList.remove('open')">Accueil</a></li>
+    <li><a href="#prestations" onclick="this.closest('.mobile-nav').classList.remove('open')">Prestations</a></li>
+    <li><a href="#contact" onclick="this.closest('.mobile-nav').classList.remove('open')">Devis</a></li>
+  </ul>
+</div>
+
+<!-- [1] HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="label label-construction"><span class="dot"></span> Construction & Ingénierie</div>
+      <h1>VOTRE CHANTIER DOCUMENTÉ À CHAQUE ÉTAPE.<br><span class="text-gradient">SANS AMBIGUÏTÉ.</span></h1>
+      <p class="hero-sub">Captation 360° périodique de l'avancement des travaux. Preuves visuelles irréfutables pour le suivi, les réceptions et les litiges. Scans horodatés et géolocalisés.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-orange"><i data-lucide="shield" style="width:18px;height:18px"></i> Demander un Devis</a>
+        <a href="#prestations" class="btn btn-ghost"><i data-lucide="layers" style="width:18px;height:18px"></i> Voir les Prestations</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="num">360°</span><span class="txt">Documentation</span></div>
+        <div class="hero-stat"><span class="num">±2mm</span><span class="txt">Précision scan</span></div>
+        <div class="hero-stat"><span class="num">100%</span><span class="txt">Horodaté</span></div>
+        <div class="hero-stat"><span class="num">24h</span><span class="txt">Accès en ligne</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [2] PROBLÈME vs SOLUTION -->
+<section class="pbs-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Le constat</div>
+      <h2>Sur un chantier, ce qui n'est pas documenté n'a jamais existé</h2>
+    </div>
+    <div class="pbs-grid">
+      <div class="pbs-card pbs-pain reveal rd1">
+        <h3><i data-lucide="alert-triangle" style="width:20px;height:20px;color:#f87171"></i> Le problème</h3>
+        <ul>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Mur construit au mauvais endroit, découvert trop tard</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Finitions non conformes sans preuve visuelle</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Sinistres après réception sans documentation</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Votre parole contre celle de l'entreprise</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Litiges BTP qui coûtent des mois et des millions</li>
+        </ul>
+      </div>
+      <div class="pbs-card pbs-fix reveal rd2">
+        <h3><i data-lucide="check-circle" style="width:20px;height:20px;color:var(--accent)"></i> La solution Arkedia</h3>
+        <ul>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Captation 3D à chaque phase clé du chantier</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Scans horodatés et géolocalisés</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Comparaison plans initiaux vs réalité construite</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Mesures à distance, consultable en ligne</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Dossier de preuves exploitable par experts et tribunaux</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [3] PRESTATIONS (Split alternating) -->
+<section class="presta-section" id="prestations">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Nos prestations</div>
+      <h2>Une documentation qui protège votre investissement</h2>
+      <p>5 prestations complémentaires pour sécuriser chaque phase de votre chantier.</p>
+    </div>
+
+    <div class="presta-row reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="calendar" style="width:48px;height:48px"></i>Visite 360° d'un chantier en cours<br><small>[ Placeholder pour votre scan chantier ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label" style="color:var(--pole-construction)">Essentiel</div>
+        <h3>Suivi Périodique de Chantier</h3>
+        <p>Passages réguliers — hebdomadaire, bimensuel ou mensuel — pour capturer l'avancement en 360°. Chaque scan est archivé avec date et localisation. Consultable en ligne par tous les intervenants, même à distance.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> Archivage horodaté · Accès en ligne 24/7</div>
+      </div>
+    </div>
+
+    <div class="presta-row reverse reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="git-compare" style="width:48px;height:48px"></i>Superposition scan vs plans BIM<br><small>[ Placeholder pour votre comparatif ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label" style="color:var(--pole-construction)">Contrôle qualité</div>
+        <h3>Comparatif Plans vs Réalité</h3>
+        <p>Superposition du nuage de points avec les plans BIM initiaux. Détection visuelle des écarts, des non-conformités et des erreurs d'exécution avant qu'elles ne coûtent cher.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> Clash detection · Écarts mesurés au mm</div>
+      </div>
+    </div>
+
+    <div class="presta-row reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="clipboard-check" style="width:48px;height:48px"></i>Constat d'état des lieux en 3D<br><small>[ Placeholder pour votre constat ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label" style="color:var(--pole-construction)">Juridique</div>
+        <h3>Constat d'État des Lieux</h3>
+        <p>Documentation 3D complète avant travaux, pendant travaux et après travaux. Indispensable pour les réceptions, les garanties décennales et les constats de sinistre.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> Avant / Pendant / Après · Géolocalisé</div>
+      </div>
+    </div>
+
+    <div class="presta-row reverse reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="scale" style="width:48px;height:48px"></i>Dossier de preuves 3D pour tribunal<br><small>[ Placeholder pour votre dossier ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label" style="color:var(--pole-construction)">Protection</div>
+        <h3>Dossier pour Litiges & Assurances</h3>
+        <p>Constitution d'un dossier de preuves visuelles irréfutables. Mesures précises, photos horodatées, modèle 3D exploitable par les experts judiciaires et les compagnies d'assurance.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> Exploitable par experts et tribunaux</div>
+      </div>
+    </div>
+
+    <div class="presta-row reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="users" style="width:48px;height:48px"></i>Dashboard de suivi pour investisseurs<br><small>[ Placeholder pour votre communication ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label" style="color:var(--pole-construction)">Communication</div>
+        <h3>Communication Promoteur</h3>
+        <p>Partagez l'avancement avec vos investisseurs et acheteurs sur plan via une visite virtuelle actualisée à chaque passage. Transparence = confiance = ventes.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> Lien partageable · Visite mise à jour</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [4] TIMELINE — Cycle de suivi ★ -->
+<section class="timeline-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Cycle type</div>
+      <h2>Un chantier documenté phase par phase</h2>
+      <p>Exemple de suivi sur un projet résidentiel de 12 mois.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <h4>Phase 0 — État des lieux initial</h4>
+        <p>Scan complet du site avant le début des travaux. Référence de base pour tous les comparatifs futurs. Mesures de l'existant si applicable.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <h4>Phase 1 — Gros œuvre</h4>
+        <p>Passages mensuels. Documentation des fondations, structure béton, ferraillage. Vérification des alignements et niveaux.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <h4>Phase 2 — Second œuvre</h4>
+        <p>Passages bimensuels. Captation avant fermeture des murs (réseaux, gaines, plomberie). Preuve de ce qui est caché derrière les cloisons.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <h4>Phase 3 — Finitions</h4>
+        <p>Passages selon avancement. Documentation des revêtements, menuiseries, peintures. Comparatif avec les prestations contractuelles.</p>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <h4>Phase 4 — Réception & Levée de réserves</h4>
+        <p>Scan final complet. Base pour le procès-verbal de réception. Suivi des réserves avec comparatif avant/après correction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [5] À QUI ÇA S'ADRESSE ★ -->
+<section class="profiles-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Pour qui</div>
+      <h2>À qui s'adresse ce service ?</h2>
+    </div>
+    <div class="profiles-grid reveal">
+      <div class="profile-card"><div class="profile-icon"><i data-lucide="building" style="width:20px;height:20px"></i></div><div><h4>Promoteurs immobiliers</h4><p>Suivez vos chantiers à distance. Rassurez vos investisseurs avec des rapports visuels.</p></div></div>
+      <div class="profile-card"><div class="profile-icon"><i data-lucide="hard-hat" style="width:20px;height:20px"></i></div><div><h4>Maîtres d'ouvrage</h4><p>Gardez le contrôle sans vous déplacer quotidiennement. Consultez l'avancement en ligne.</p></div></div>
+      <div class="profile-card"><div class="profile-icon"><i data-lucide="pencil-ruler" style="width:20px;height:20px"></i></div><div><h4>Architectes & BET</h4><p>Vérifiez la conformité de l'exécution vs la conception. Détectez les écarts en amont.</p></div></div>
+      <div class="profile-card"><div class="profile-icon"><i data-lucide="hammer" style="width:20px;height:20px"></i></div><div><h4>Entreprises de construction</h4><p>Documentez votre travail pour éviter les contestations. Protégez-vous juridiquement.</p></div></div>
+      <div class="profile-card"><div class="profile-icon"><i data-lucide="shield" style="width:20px;height:20px"></i></div><div><h4>Assureurs & Experts</h4><p>Disposez de preuves 3D exploitables pour vos évaluations de sinistres et expertises.</p></div></div>
+      <div class="profile-card"><div class="profile-icon"><i data-lucide="scale" style="width:20px;height:20px"></i></div><div><h4>Avocats & Juridique</h4><p>Dossiers de preuves visuelles horodatées pour les contentieux construction.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- [6] LIVRABLES -->
+<section class="deliverables-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Livrables</div>
+      <h2>Ce que vous recevez à chaque passage</h2>
+    </div>
+    <div class="deliverables-grid reveal">
+      <div class="deliv-card"><i data-lucide="box" style="width:28px;height:28px"></i><h4>Visite 360° horodatée</h4><p>Consultable en ligne par tous les intervenants</p><code>Lien web</code></div>
+      <div class="deliv-card"><i data-lucide="scan" style="width:28px;height:28px"></i><h4>Nuage de points</h4><p>Exploitation multi-logiciels</p><code>E57</code> <code>LAS</code></div>
+      <div class="deliv-card"><i data-lucide="file-text" style="width:28px;height:28px"></i><h4>Rapport comparatif</h4><p>Plans vs réalité, écarts mesurés</p><code>PDF</code></div>
+      <div class="deliv-card"><i data-lucide="layout" style="width:28px;height:28px"></i><h4>Plans 2D</h4><p>Documentation technique</p><code>DWG</code> <code>PDF</code></div>
+      <div class="deliv-card"><i data-lucide="video" style="width:28px;height:28px"></i><h4>Vidéo drone</h4><p>Reporting et communication</p><code>MP4</code></div>
+      <div class="deliv-card"><i data-lucide="database" style="width:28px;height:28px"></i><h4>Modèle BIM 3D</h4><p>Conception, rénovation</p><code>RVT</code> <code>IFC</code></div>
+    </div>
+  </div>
+</section>
+
+<!-- [7] STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Impact</div><h2>La documentation 3D en chiffres</h2></div>
+    <div class="stats-grid">
+      <div class="stat-card reveal rd1"><div class="stat-num">-70%</div><div class="stat-txt">De litiges grâce à la documentation horodatée</div></div>
+      <div class="stat-card reveal rd2"><div class="stat-num">±2mm</div><div class="stat-txt">Précision du scan pour détecter chaque écart</div></div>
+      <div class="stat-card reveal rd3"><div class="stat-num">24/7</div><div class="stat-txt">Accès en ligne pour toutes les parties prenantes</div></div>
+      <div class="stat-card reveal rd4"><div class="stat-num">10min</div><div class="stat-txt">Pour régler un désaccord avec le scan horodaté</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- [8] PROCESS -->
+<section class="process-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Déroulement</div><h2>Comment fonctionne le suivi</h2></div>
+    <div class="process-grid reveal">
+      <div class="process-step"><div class="step-num">01</div><h4>Planification</h4><p>On définit le calendrier de passages et les zones à capturer à chaque phase.</p></div>
+      <div class="process-step"><div class="step-num">02</div><h4>Captation périodique</h4><p>Nos techniciens interviennent selon le planning. Scan LiDAR + photos 360°. 1 à 3h par passage.</p></div>
+      <div class="process-step"><div class="step-num">03</div><h4>Traitement & Archivage</h4><p>Chaque scan est traité, horodaté et mis en ligne sur une plateforme consultable.</p></div>
+      <div class="process-step"><div class="step-num">04</div><h4>Rapport & Comparatif</h4><p>Rapports comparatifs (avant/après, plans vs réalité) avec mesures sur demande.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- [9] UPSELL PÔLE CONSTRUCTION -->
+<section class="combo-section">
+  <div class="container">
+    <div class="combo-inner reveal">
+      <div class="overline" style="color:var(--pole-construction);font:600 .72rem/1 var(--font-h);letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px">Pôle Construction complet</div>
+      <h2>Relevé initial + <span class="text-gradient">Suivi continu</span></h2>
+      <p>Combinez le Scan to BIM (relevé de l'existant) avec le suivi périodique. De la première mesure à la réception finale, chaque étape est documentée.</p>
+      <div class="combo-grid">
+        <div class="combo-item"><i data-lucide="scan" style="width:28px;height:28px"></i><h4>Scan to BIM</h4><p>Relevé initial précis</p></div>
+        <div class="combo-item"><i data-lucide="calendar" style="width:28px;height:28px"></i><h4>Suivi Périodique</h4><p>Documentation à chaque phase</p></div>
+        <div class="combo-item"><i data-lucide="plane" style="width:28px;height:28px"></i><h4>Drone</h4><p>Vue aérienne du chantier</p></div>
+        <div class="combo-item"><i data-lucide="shield" style="width:28px;height:28px"></i><h4>Dossier Litiges</h4><p>Preuves horodatées</p></div>
+      </div>
+      <a href="#contact" class="btn btn-orange"><i data-lucide="zap" style="width:18px;height:18px"></i> Devis Pôle Construction Complet</a>
+      <p style="margin-top:16px;font-size:.82rem;color:var(--text-muted)">Voir aussi : <a href="scan-to-bim-releves-3d.html" style="color:var(--accent)">Scan to BIM</a> · <a href="prises-de-vues-drone.html" style="color:var(--accent)">Drone</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- [10] TESTIMONIALS -->
+<section class="testi-section">
+  <div class="container"><div class="section-header reveal"><div class="overline">Témoignages</div><h2>Ils sécurisent leurs chantiers avec Arkedia</h2></div></div>
+  <div class="testi-scroll">
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Les plans métrés fournis par Arkedia nous ont fait gagner 3 jours sur le chantier de Zone 4. Quand il y a eu un désaccord avec l'entreprise, le scan horodaté a réglé le problème en 10 minutes.</div><div class="testi-author"><div class="testi-avatar">AC</div><div><div class="testi-name">Archi-Concept</div><div class="testi-role">Architecture</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Le comparatif plans vs réalité nous a permis de détecter une erreur de positionnement d'un mur porteur avant le coulage du plancher. On a évité une catastrophe.</div><div class="testi-author"><div class="testi-avatar">EC</div><div><div class="testi-name">Entreprise CI Bâtiment</div><div class="testi-role">Construction</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Nos investisseurs reçoivent un lien de visite virtuelle actualisé à chaque phase. La transparence a renforcé leur confiance et accéléré les décaissements.</div><div class="testi-author"><div class="testi-avatar">PI</div><div><div class="testi-name">Promoteur Ivoire</div><div class="testi-role">Promotion immobilière</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Le dossier de preuves 3D a été déterminant dans notre expertise de sinistre. Les mesures horodatées ont tranché le désaccord entre les parties en une seule réunion.</div><div class="testi-author"><div class="testi-avatar">EA</div><div><div class="testi-name">Expert Assurances CI</div><div class="testi-role">Expertise</div></div></div></div>
+    <!-- Duplication boucle -->
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Les plans métrés fournis par Arkedia nous ont fait gagner 3 jours sur le chantier de Zone 4. Quand il y a eu un désaccord avec l'entreprise, le scan horodaté a réglé le problème en 10 minutes.</div><div class="testi-author"><div class="testi-avatar">AC</div><div><div class="testi-name">Archi-Concept</div><div class="testi-role">Architecture</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Le comparatif plans vs réalité nous a permis de détecter une erreur de positionnement d'un mur porteur avant le coulage du plancher. On a évité une catastrophe.</div><div class="testi-author"><div class="testi-avatar">EC</div><div><div class="testi-name">Entreprise CI Bâtiment</div><div class="testi-role">Construction</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Nos investisseurs reçoivent un lien de visite virtuelle actualisé à chaque phase. La transparence a renforcé leur confiance et accéléré les décaissements.</div><div class="testi-author"><div class="testi-avatar">PI</div><div><div class="testi-name">Promoteur Ivoire</div><div class="testi-role">Promotion immobilière</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Le dossier de preuves 3D a été déterminant dans notre expertise de sinistre. Les mesures horodatées ont tranché le désaccord entre les parties en une seule réunion.</div><div class="testi-author"><div class="testi-avatar">EA</div><div><div class="testi-name">Expert Assurances CI</div><div class="testi-role">Expertise</div></div></div></div>
+  </div>
+</section>
+
+<!-- [11] FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Questions fréquentes</div><h2>Tout savoir sur le suivi de chantier 3D</h2></div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q">À quelle fréquence passez-vous sur le chantier ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Cela dépend de la vitesse d'avancement. Pour un chantier résidentiel, un passage bimensuel ou mensuel est courant. Pour un projet complexe, un passage hebdomadaire peut être nécessaire. On adapte le rythme à vos besoins.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Les scans sont-ils admissibles comme preuve juridique ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Les scans 3D horodatés et géolocalisés constituent une documentation factuelle de l'état du chantier à un instant T. Ils sont de plus en plus utilisés comme pièces dans les dossiers d'expertise et les procédures judiciaires en construction.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Peut-on accéder aux scans à distance ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Oui. Tous les scans sont hébergés en ligne et accessibles via un simple lien. Vos équipes, partenaires et investisseurs peuvent consulter l'avancement depuis n'importe où dans le monde, 24h/24.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Proposez-vous un abonnement pour le suivi régulier ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Oui. Nous proposons des formules d'abonnement avec tarifs dégressifs pour les suivis périodiques sur la durée du chantier. Contactez-nous pour un devis adapté à votre calendrier de travaux.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Quel est le délai de mise en ligne après un passage ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Les scans sont traités et mis en ligne sous 24 à 48h après chaque passage. Les rapports comparatifs sont livrés sous 72h si demandés.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- [12] CTA + FORM -->
+<section class="cta-section" id="contact">
+  <div class="cta-inner">
+    <h2>Sécurisez votre chantier <span class="text-gradient">avec la documentation 3D</span></h2>
+    <p>Devis sous 24h. Formules ponctuelles ou abonnement. Intervention rapide.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
+      <a href="https://wa.me/2250700342826" target="_blank" class="btn btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 01-5.39-1.586l-.377-.232-3.91 1.31 1.31-3.91-.232-.377A9.94 9.94 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg> WhatsApp Direct</a>
+    </div>
+    <div class="contact-form reveal">
+      <h3>Décrivez votre chantier</h3>
+      <form action="contact.php" method="POST">
+        <div class="form-grid">
+          <div class="form-group"><label>Nom & Prénom</label><input type="text" name="nom" placeholder="Votre nom complet" required></div>
+          <div class="form-group"><label>Entreprise / Structure</label><input type="text" name="entreprise" placeholder="Promoteur, archi, BET, maître d'ouvrage..."></div>
+          <div class="form-group"><label>Téléphone</label><input type="tel" name="telephone" placeholder="+225 07 00 34 2826" required></div>
+          <div class="form-group"><label>Type de besoin</label><select name="type_projet"><option value="Suivi périodique">Suivi périodique de chantier</option><option value="Comparatif">Comparatif plans vs réalité</option><option value="État des lieux">Constat d'état des lieux</option><option value="Litiges">Dossier litiges & assurances</option><option value="Communication">Communication promoteur</option><option value="Pack Construction">Pack Construction complet</option></select></div>
+          <div class="form-group form-full"><label>Localisation du chantier</label><input type="text" name="localisation" placeholder="Ex: Cocody Riviera, Bingerville, Plateau..."></div>
+          <div class="form-group form-full"><label>Décrivez votre chantier</label><textarea name="message" rows="4" placeholder="Type de projet, surface, phase actuelle, fréquence de suivi souhaitée, durée estimée..." required></textarea></div>
+          <div class="form-full"><button type="submit" class="contact-submit">ENVOYER MA DEMANDE DE DEVIS</button></div>
+        </div>
+      </form>
+      <div class="form-ps">🔒 Vos données sont sécurisées. Devis sous 24h.<br>📋 <strong>Formules abonnement disponibles</strong> — tarifs dégressifs pour les suivis longue durée.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col"><div class="footer-brand"><img src="favicon.svg" alt="Logo">ARKEDIA<span>3D</span></div><p style="font-size:.88rem">Donnez une nouvelle dimension à vos espaces.</p></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="/cdn-cgi/l/email-protection#6d0e0203190c0e192d0c1f060809040c5e09430e04"><span class="__cf_email__" data-cfemail="05666a6b716466714564776e60616c6436612b666c">[email&#160;protected]</span></a></li><li>+225 07 00 34 2826</li><li>Abidjan, Côte d'Ivoire</li></ul></div>
+    <div class="footer-col"><h4>Pôle Construction</h4><ul><li><a href="scan-to-bim-releves-3d.html">Scan to BIM</a></li><li><a href="#">Suivi de Chantier</a></li><li><a href="prises-de-vues-drone.html">Drone</a></li><li><a href="#contact">Devis</a></li></ul></div>
+    <div class="footer-col"><h4>Suivez-nous</h4><div class="social-row"><a href="https://www.linkedin.com/company/arkedia3d/" target="_blank"><i data-lucide="linkedin" style="width:16px;height:16px"></i></a><a href="https://www.instagram.com/arkedia3d/" target="_blank"><i data-lucide="instagram" style="width:16px;height:16px"></i></a><a href="#"><i data-lucide="facebook" style="width:16px;height:16px"></i></a><a href="https://www.tiktok.com/@arkedia3d4/" target="_blank"><i data-lucide="music" style="width:16px;height:16px"></i></a></div></div>
+  </div>
+  <div class="copyright">&copy; 2025 ARKEDIA 3D — Tous droits réservés. · <a href="#" style="color:var(--accent)">Mentions légales</a> · <a href="#" style="color:var(--accent)">CGV</a></div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/2250700342826" target="_blank" class="wa-float"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 01-5.39-1.586l-.377-.232-3.91 1.31 1.31-3.91-.232-.377A9.94 9.94 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+
+<!-- SCRIPTS -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+try{lucide.createIcons()}catch(e){}
+const navbar=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{navbar.classList.toggle('scrolled',window.scrollY>40)});
+const obs=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('visible')})},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.querySelectorAll('.faq-q').forEach(btn=>{btn.addEventListener('click',()=>{const w=btn.classList.contains('open');document.querySele

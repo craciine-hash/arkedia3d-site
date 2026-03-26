@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo & Vidéo Professionnelle | ARKEDIA 3D — Photographe Immobilier Abidjan</title>
+<meta name="description" content="Photographe immobilier et vidéaste professionnel à Abidjan. Photo HDR, vidéo cinématique, reels, drone. Contenu marketing premium pour l'immobilier, l'architecture et l'hôtellerie.">
+<meta name="keywords" content="photographe immobilier abidjan, vidéo architecture côte d'ivoire, photo commercial abidjan, photo HDR, vidéo drone immobilier, contenu marketing immobilier">
+<meta property="og:title" content="Photo & Vidéo Professionnelle — ARKEDIA 3D">
+<meta property="og:description" content="Des visuels qui vendent. Photo HDR, vidéo cinématique, reels pour l'immobilier et le commerce à Abidjan.">
+<meta property="og:url" content="https://www.arkedia3d.ci/photo-video-professionnelle">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+/*=============================================
+  ARKEDIA 3D — PHOTO & VIDÉO PROFESSIONNELLE
+  Design System v3 · White Label
+=============================================*/
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg-primary:#050d1a;--bg-secondary:#0a1628;--bg-tertiary:#0f1f35;--bg-surface:#142a45;
+  --accent:#00F5FF;--accent-glow:rgba(0,245,255,0.15);
+  --accent-gradient:linear-gradient(135deg,#00F5FF 0%,#0080FF 100%);
+  --orange-gradient:linear-gradient(135deg,#F59E0B,#F97316,#FB923C);
+  --pole-immersion:#00F5FF;--pole-construction:#FF6B35;--pole-digital:#7C3AED;
+  --text-primary:#ffffff;--text-secondary:#b8c5d4;--text-muted:#6b7b8d;
+  --glass-card:rgba(20,30,50,0.7);--glass-blur:blur(10px);
+  --glass-border:rgba(255,255,255,0.08);--glass-hover:rgba(0,245,255,0.3);
+  --shadow-lg:0 20px 60px rgba(0,0,0,0.5);--shadow-glow:0 0 20px rgba(0,245,255,0.2);
+  --font-h:'Sora',sans-serif;--font-b:'DM Sans',sans-serif;
+  --ease:.3s ease;--smooth:.4s cubic-bezier(.4,0,.2,1);
+  --red-card:rgba(220,38,38,0.08);--red-border:rgba(220,38,38,0.25);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--bg-primary);color:var(--text-secondary);overflow-x:hidden;-webkit-font-smoothing:antialiased;line-height:1.7}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+::selection{background:var(--accent);color:var(--bg-primary)}
+.container{max-width:1280px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+h1,h2,h3,h4,h5{font-family:var(--font-h);color:var(--text-primary);font-weight:700}
+
+/* ═══ GLASS ═══ */
+.glass-card{background:var(--glass-card);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);border:1px solid var(--glass-border);border-radius:20px;padding:clamp(1.5rem,3vw,2.5rem);transition:transform var(--smooth),box-shadow var(--smooth),border-color var(--smooth);position:relative;overflow:hidden}
+.glass-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--glass-hover)}
+.glass-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);opacity:0;transition:opacity .3s}
+.glass-card:hover::before{opacity:1}
+.text-gradient{background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.label{display:inline-flex;align-items:center;gap:8px;font:600 .72rem/1 var(--font-h);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);padding:8px 18px;border-radius:50px;border:1px solid rgba(0,245,255,.2);background:var(--accent-glow)}
+.dot{width:6px;height:6px;background:var(--accent);border-radius:50%;animation:pulseDot 2s ease infinite;box-shadow:0 0 8px var(--accent)}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.5)}}
+
+/* ═══ BUTTONS ═══ */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;font:600 .85rem/1 var(--font-h);border-radius:12px;cursor:pointer;transition:all var(--smooth);border:none;letter-spacing:.02em}
+.btn-orange{background:var(--orange-gradient);color:var(--bg-primary);box-shadow:0 4px 25px rgba(249,115,22,.3)}
+.btn-orange:hover{box-shadow:0 8px 40px rgba(249,115,22,.45);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+.btn-ghost:hover{background:var(--accent-glow);box-shadow:var(--shadow-glow);transform:translateY(-2px)}
+.btn-outline{background:transparent;border:1.5px solid var(--glass-border);color:var(--text-primary)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-glow)}
+.btn-whatsapp{background:#25D366;color:#fff;box-shadow:0 4px 20px rgba(37,211,102,.3)}
+.btn-whatsapp:hover{box-shadow:0 8px 30px rgba(37,211,102,.5);transform:translateY(-2px)}
+
+/* ═══ SECTION HEADER ═══ */
+.section-header{text-align:center;margin-bottom:56px}
+.section-header .overline{font:600 .72rem/1 var(--font-h);letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.section-header h2{font:700 clamp(1.75rem,3.5vw,2.8rem)/1.15 var(--font-h);letter-spacing:-.02em;margin-bottom:14px}
+.section-header p{font:400 clamp(.95rem,1.5vw,1.15rem)/1.6 var(--font-b);color:var(--text-secondary);max-width:580px;margin:0 auto}
+
+/* ═══ NAVBAR ═══ */
+.navbar{position:fixed;top:0;width:100%;z-index:100;background:rgba(5,13,26,.6);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--glass-border);transition:all .3s}
+.navbar.scrolled{background:rgba(5,13,26,.95)}
+.navbar .container{display:flex;align-items:center;justify-content:space-between;height:72px}
+.navbar__logo{font:700 1.3rem/1 var(--font-h);letter-spacing:.05em;display:flex;align-items:center;gap:10px;color:var(--text-primary)}
+.navbar__logo span{color:var(--accent)}
+.navbar__logo img{height:32px;width:auto}
+.navbar__menu{display:flex;align-items:center;gap:2rem;list-style:none}
+.navbar__menu a{font:500 .9rem/1 var(--font-b);color:var(--text-secondary);transition:color .2s}
+.navbar__menu a:hover{color:var(--accent)}
+.navbar__cta{background:var(--orange-gradient)!important;color:var(--bg-primary)!important;font-weight:600!important;padding:10px 22px;border-radius:10px;font-size:.85rem!important}
+.burger{display:none;cursor:pointer;background:none;border:none;color:var(--text-primary)}
+.mobile-nav{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--bg-secondary);backdrop-filter:blur(20px);padding:80px 24px;z-index:999;transition:.4s cubic-bezier(.4,0,.2,1);border-left:1px solid var(--glass-border)}
+.mobile-nav.open{right:0}
+.mobile-nav ul{list-style:none;display:flex;flex-direction:column;gap:24px}
+.mobile-nav a{font:500 1.05rem/1 var(--font-b);color:var(--text-secondary)}
+.mobile-close{position:absolute;top:20px;right:20px;cursor:pointer;color:var(--text-muted);background:none;border:none}
+
+/* ═══ HERO ═══ */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 50% 0%,rgba(0,245,255,.06) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 80% 70%,rgba(0,128,255,.04) 0%,transparent 50%);pointer-events:none}
+.hero::after{content:'';position:absolute;left:0;width:100%;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.2;z-index:1;animation:scanLine 5s ease infinite}
+@keyframes scanLine{0%{top:15%;opacity:0}10%{opacity:.25}90%{opacity:.25}100%{top:85%;opacity:0}}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,245,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,245,255,.03) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+.hero .container{position:relative;z-index:2}
+.hero-content{max-width:760px}
+.hero h1{font:800 clamp(2.2rem,5vw,3.8rem)/1.05 var(--font-h);letter-spacing:-.03em;text-transform:uppercase;margin:20px 0}
+.hero-sub{font:400 clamp(1rem,2vw,1.2rem)/1.6 var(--font-b);color:var(--text-secondary);max-width:580px;margin-bottom:32px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.hero-stats{display:flex;gap:40px;flex-wrap:wrap}
+.hero-stat .num{font:800 2rem/1 var(--font-h);color:var(--accent)}
+.hero-stat .txt{font:400 .78rem/1 var(--font-b);color:var(--text-muted);margin-top:6px;text-transform:uppercase;letter-spacing:.08em}
+
+/* ═══ PROBLEM vs SOLUTION ═══ */
+.pbs-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.pbs-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1000px;margin:0 auto}
+.pbs-card{border-radius:20px;padding:36px 32px}
+.pbs-pain{background:var(--red-card);border:1px solid var(--red-border)}
+.pbs-pain h3{color:#f87171}
+.pbs-fix{background:var(--accent-glow);border:1px solid rgba(0,245,255,.25);transform:scale(1.03)}
+.pbs-fix h3{color:var(--accent)}
+.pbs-card h3{font:700 1.15rem/1.3 var(--font-h);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.pbs-card ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.pbs-card li{font:400 .92rem/1.5 var(--font-b);display:flex;align-items:flex-start;gap:10px}
+.pbs-card li i{flex-shrink:0;margin-top:3px}
+
+/* ═══ PRESTATIONS (Split alternating) ═══ */
+.presta-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.presta-row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1100px;margin:0 auto;padding:40px 0}
+.presta-row:not(:last-child){border-bottom:1px solid var(--glass-border)}
+.presta-row.reverse .presta-visual{order:-1}
+.presta-visual{border-radius:16px;overflow:hidden;border:1px solid var(--glass-border);background:var(--bg-tertiary);aspect-ratio:16/10;display:flex;align-items:center;justify-content:center}
+.presta-visual-placeholder{display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--text-muted);font:400 .82rem/1.4 var(--font-b);text-align:center;padding:20px}
+.presta-visual-placeholder i{color:var(--accent);opacity:.5}
+.presta-text .pt-label{font:600 .68rem/1 var(--font-h);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.presta-text h3{font:700 clamp(1.2rem,2.5vw,1.6rem)/1.2 var(--font-h);margin-bottom:14px}
+.presta-text p{font:400 .95rem/1.65 var(--font-b);color:var(--text-secondary);margin-bottom:16px}
+.presta-text .pt-highlight{font:500 .88rem/1.5 var(--font-b);color:var(--accent);display:flex;align-items:center;gap:8px}
+
+/* ═══ GALLERY ═══ */
+.gallery-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.gallery-filters{display:flex;justify-content:center;gap:8px;margin-bottom:40px;flex-wrap:wrap}
+.gal-btn{padding:10px 22px;border-radius:50px;font:600 .8rem/1 var(--font-h);cursor:pointer;border:1px solid var(--glass-border);color:var(--text-muted);background:transparent;transition:all var(--ease);letter-spacing:.04em;text-transform:uppercase}
+.gal-btn:hover{border-color:var(--accent);color:var(--accent)}
+.gal-btn.active{background:var(--accent-gradient);color:var(--bg-primary);border-color:transparent}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:0 auto}
+.gal-item{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--bg-tertiary);border:1px solid var(--glass-border);position:relative;cursor:pointer;transition:all var(--smooth)}
+.gal-item:hover{transform:scale(1.03);box-shadow:var(--shadow-lg);border-color:var(--glass-hover)}
+.gal-item-inner{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--text-muted);font:400 .8rem/1.3 var(--font-b);text-align:center;padding:16px}
+.gal-item-inner i{color:var(--accent);opacity:.4}
+.gal-overlay{position:absolute;bottom:0;left:0;right:0;padding:14px 16px;background:linear-gradient(transparent,rgba(5,13,26,.85));opacity:0;transition:opacity .3s}
+.gal-item:hover .gal-overlay{opacity:1}
+.gal-overlay span{font:600 .75rem/1 var(--font-h);color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.gal-overlay p{font:400 .82rem/1.3 var(--font-b);color:var(--text-secondary);margin-top:4px}
+.gallery-more{text-align:center;margin-top:32px}
+
+/* ═══ SECTORS ACCORDION ═══ */
+.sectors-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.sectors-list{max-width:800px;margin:0 auto}
+.sector-item{border-bottom:1px solid var(--glass-border)}
+.sector-trigger{width:100%;text-align:left;padding:22px 0;cursor:pointer;background:none;border:none;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sector-trigger h4{font:600 1rem/1.3 var(--font-h);color:var(--text-secondary);transition:color .3s}
+.sector-trigger i{color:var(--text-muted);transition:transform .3s,color .3s;flex-shrink:0}
+.sector-item.active .sector-trigger h4{color:var(--accent)}
+.sector-item.active .sector-trigger i{transform:rotate(180deg);color:var(--accent)}
+.sector-body{max-height:0;overflow:hidden;transition:max-height .5s cubic-bezier(.4,0,.2,1)}
+.sector-body-inner{padding:0 0 20px}
+.sector-body p{font:400 .9rem/1.6 var(--font-b);color:var(--text-muted)}
+
+/* ═══ STATS ═══ */
+.stats-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary);position:relative;overflow:hidden}
+.stats-section::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(0,245,255,.05) 0%,transparent 70%);bottom:-200px;right:-100px;pointer-events:none}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1000px;margin:0 auto}
+.stat-card{text-align:center;padding:36px 20px;border-radius:20px;background:var(--glass-card);border:1px solid var(--glass-border);transition:all var(--smooth)}
+.stat-card:hover{border-color:var(--glass-hover);transform:translateY(-3px)}
+.stat-num{font:800 2.6rem/1 var(--font-h);background:var(--accent-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:8px}
+.stat-txt{font:400 .85rem/1.5 var(--font-b);color:var(--text-muted)}
+
+/* ═══ PROCESS ═══ */
+.process-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px;margin:0 auto;position:relative}
+.process-grid::before{content:'';position:absolute;top:40px;left:calc(12.5% + 10px);right:calc(12.5% + 10px);height:2px;background:linear-gradient(90deg,transparent,rgba(0,245,255,.25),rgba(0,245,255,.25),transparent)}
+.process-step{text-align:center;position:relative;z-index:1}
+.step-num{width:80px;height:80px;border-radius:50%;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font:800 1.6rem/1 var(--font-h);color:var(--accent);background:var(--bg-primary);border:2px solid rgba(0,245,255,.25);box-shadow:0 0 30px rgba(0,245,255,.08)}
+.process-step h4{font:600 .95rem/1.3 var(--font-h);margin-bottom:8px}
+.process-step p{font:400 .82rem/1.55 var(--font-b);color:var(--text-muted);max-width:220px;margin:0 auto}
+
+/* ═══ UPSELL COMBO ═══ */
+.combo-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary);position:relative;overflow:hidden}
+.combo-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 50%,rgba(249,115,22,.04) 0%,transparent 70%);pointer-events:none}
+.combo-inner{max-width:900px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.combo-inner h2{font:800 clamp(1.6rem,3.5vw,2.4rem)/1.15 var(--font-h);margin-bottom:16px}
+.combo-inner>p{font:400 1.05rem/1.6 var(--font-b);color:var(--text-secondary);max-width:600px;margin:0 auto 32px}
+.combo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:32px}
+.combo-item{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:16px;padding:24px 16px;text-align:center;transition:all var(--smooth)}
+.combo-item:hover{border-color:var(--glass-hover);transform:translateY(-3px)}
+.combo-item i{color:var(--accent);margin-bottom:12px}
+.combo-item h4{font:600 .88rem/1.3 var(--font-h);margin-bottom:6px}
+.combo-item p{font:400 .78rem/1.4 var(--font-b);color:var(--text-muted)}
+
+/* ═══ TESTIMONIALS ═══ */
+.testi-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-primary);overflow:hidden}
+.testi-scroll{display:flex;gap:24px;animation:scrollTesti 30s linear infinite;width:max-content}
+.testi-card{width:380px;flex-shrink:0;background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:28px}
+.testi-stars{color:#F59E0B;font-size:.85rem;margin-bottom:12px;letter-spacing:2px}
+.testi-quote{font:400 .95rem/1.6 var(--font-b);color:var(--text-secondary);font-style:italic;margin-bottom:18px;padding-left:16px;border-left:2px solid var(--accent)}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:42px;height:42px;border-radius:50%;background:var(--accent-gradient);display:flex;align-items:center;justify-content:center;font:700 .85rem/1 var(--font-h);color:var(--bg-primary)}
+.testi-name{font:600 .88rem/1.2 var(--font-h);color:var(--text-primary)}
+.testi-role{font:400 .75rem/1 var(--font-b);color:var(--text-muted)}
+@keyframes scrollTesti{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ═══ FAQ ═══ */
+.faq-section{padding:clamp(4rem,8vw,7rem) 0;background:var(--bg-secondary)}
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--glass-border)}
+.faq-q{width:100%;text-align:left;padding:22px 0;cursor:pointer;background:none;border:none;color:var(--text-primary);font:600 .95rem/1.4 var(--font-h);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.faq-q i{width:18px;height:18px;color:var(--accent);transition:transform .3s;flex-shrink:0}
+.faq-q.open i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1)}
+.faq-a-inner{padding:0 0 22px;font:400 .9rem/1.7 var(--font-b);color:var(--text-muted)}
+
+/* ═══ CTA + FORM ═══ */
+.cta-section{padding:clamp(5rem,10vw,8rem) 0;position:relative;overflow:hidden}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 100%,rgba(0,245,255,.07) 0%,transparent 70%);pointer-events:none}
+.cta-inner{max-width:800px;margin:0 auto;text-align:center;position:relative;z-index:1}
+.cta-inner h2{font:800 clamp(1.8rem,4vw,2.8rem)/1.1 var(--font-h);margin-bottom:16px}
+.cta-inner>p{font:400 1.05rem/1.6 var(--font-b);color:var(--text-secondary);max-width:520px;margin:0 auto 36px}
+.contact-form{background:var(--glass-card);border:1px solid var(--glass-border);border-radius:20px;padding:36px;margin-top:40px;text-align:left}
+.contact-form h3{font:700 1.2rem/1.3 var(--font-h);margin-bottom:24px;text-align:center}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-full{grid-column:span 2}
+.form-group label{display:block;font:500 .82rem/1 var(--font-b);color:var(--text-secondary);margin-bottom:6px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 16px;background:rgba(15,23,42,.5);border:1px solid var(--glass-border);border-radius:10px;color:var(--text-primary);font:400 .9rem/1.4 var(--font-b);outline:none;transition:border-color .2s}
+.form-group input::placeholder,.form-group textarea::placeholder{color:var(--text-muted)}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent)}
+.form-group select{appearance:none}
+.contact-submit{width:100%;padding:16px;background:var(--orange-gradient);color:var(--bg-primary);font:700 .95rem/1 var(--font-h);border:none;border-radius:12px;cursor:pointer;transition:all .3s;margin-top:8px}
+.contact-submit:hover{box-shadow:0 8px 30px rgba(249,115,22,.4);transform:translateY(-2px)}
+.form-ps{text-align:center;font:400 .78rem/1.4 var(--font-b);color:var(--text-muted);margin-top:12px}
+
+/* ═══ FOOTER ═══ */
+footer{background:#020c1b;padding:56px 0 0;color:var(--text-muted)}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px;max-width:1280px;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.footer-brand{font:700 1.35rem/1 var(--font-h);color:var(--text-primary);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer-brand span{color:var(--accent)}
+.footer-brand img{height:28px}
+.footer-col h4{font:600 .9rem/1 var(--font-h);color:var(--text-primary);margin-bottom:18px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:10px;font-size:.88rem}
+.footer-col a:hover{color:var(--accent)}
+.social-row{display:flex;gap:10px}
+.social-row a{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;border:1px solid var(--glass-border);transition:all .3s}
+.social-row a:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-glow)}
+.copyright{text-align:center;margin-top:48px;padding:20px;border-top:1px solid var(--glass-border);font-size:.8rem}
+.wa-float{position:fixed;bottom:28px;right:28px;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(37,211,102,.4);z-index:1000;transition:transform .3s}
+.wa-float:hover{transform:scale(1.1)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.rd1{transition-delay:.1s}.rd2{transition-delay:.2s}.rd3{transition-delay:.3s}.rd4{transition-delay:.4s}
+@keyframes fallbackReveal{to{opacity:1;transform:translateY(0)}}
+.reveal{animation:fallbackReveal .8s ease 2s forwards}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:1024px){.pbs-grid{grid-template-columns:1fr}.presta-row{grid-template-columns:1fr;gap:24px}.presta-row.reverse .presta-visual{order:0}.gallery-grid{grid-template-columns:repeat(2,1fr)}.stats-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr);gap:40px 20px}.process-grid::before{display:none}.combo-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.navbar__menu{display:none}.burger{display:block}.hero{padding:100px 0 60px}.hero-stats{gap:20px}.gallery-grid{grid-template-columns:1fr}.stats-grid,.combo-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.form-full{grid-column:span 1}.pbs-fix{transform:scale(1)}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="index.html" class="navbar__logo"><img src="favicon.svg" alt="Arkedia 3D">ARKEDIA <span>3D</span></a>
+    <ul class="navbar__menu">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#solutions">Solutions</a></li>
+      <li><a href="#gallery">Galerie</a></li>
+      <li><a href="#contact" class="navbar__cta">Devis Gratuit</a></li>
+    </ul>
+    <button class="burger" onclick="document.getElementById('mobileNav').classList.toggle('open')"><i data-lucide="menu" style="width:24px;height:24px"></i></button>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="this.parentElement.classList.remove('open')"><i data-lucide="x" style="width:22px;height:22px"></i></button>
+  <ul>
+    <li><a href="index.html" onclick="this.closest('.mobile-nav').classList.remove('open')">Accueil</a></li>
+    <li><a href="#gallery" onclick="this.closest('.mobile-nav').classList.remove('open')">Galerie</a></li>
+    <li><a href="#contact" onclick="this.closest('.mobile-nav').classList.remove('open')">Devis</a></li>
+  </ul>
+</div>
+
+<!-- [1] HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="label"><span class="dot"></span> Immersion & Visite Virtuelle</div>
+      <h1>VOS ESPACES MÉRITENT MIEUX QUE DES PHOTOS AU TÉLÉPHONE.<br><span class="text-gradient">DES VISUELS QUI VENDENT.</span></h1>
+      <p class="hero-sub">Photo HDR, vidéo cinématique et contenu marketing de qualité professionnelle pour l'immobilier, l'architecture, l'hôtellerie et le commerce. Des visuels qui attirent, rassurent et convertissent.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-orange"><i data-lucide="calendar-check" style="width:18px;height:18px"></i> Demander un Devis</a>
+        <a href="#gallery" class="btn btn-ghost"><i data-lucide="image" style="width:18px;height:18px"></i> Voir la Galerie</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="num">HDR</span><span class="txt">Photo Pro</span></div>
+        <div class="hero-stat"><span class="num">4K+</span><span class="txt">Vidéo Ciné</span></div>
+        <div class="hero-stat"><span class="num">48h</span><span class="txt">Livraison</span></div>
+        <div class="hero-stat"><span class="num">100%</span><span class="txt">Droits cédés</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [2] PROBLÈME vs SOLUTION -->
+<section class="pbs-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Le constat</div>
+      <h2>Une image vaut mille mots. Une mauvaise image fait fuir mille clients.</h2>
+    </div>
+    <div class="pbs-grid">
+      <div class="pbs-card pbs-pain reveal rd1">
+        <h3><i data-lucide="alert-triangle" style="width:20px;height:20px;color:#f87171"></i> Le problème</h3>
+        <ul>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Photos sombres, floues, prises au téléphone</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Valeur perçue du bien en chute libre</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Prospects qui scrollent sans s'arrêter</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Annonces noyées dans la masse</li>
+          <li><i data-lucide="x" style="width:16px;height:16px;color:#f87171"></i> Zéro contenu vidéo pour les réseaux</li>
+        </ul>
+      </div>
+      <div class="pbs-card pbs-fix reveal rd2">
+        <h3><i data-lucide="check-circle" style="width:20px;height:20px;color:var(--accent)"></i> La solution Arkedia</h3>
+        <ul>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Éclairage maîtrisé, HDR, angles étudiés</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Post-production soignée et professionnelle</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Visuels qui stoppent le scroll</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Vidéo cinématique + reels social media</li>
+          <li><i data-lucide="check" style="width:16px;height:16px;color:var(--accent)"></i> Tous les contenus livrés en un passage</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [3] PRESTATIONS (Split alternating) -->
+<section class="presta-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Nos prestations</div>
+      <h2>Des visuels qui vendent, pas juste des photos</h2>
+      <p>Chaque prestation est pensée pour maximiser l'attractivité de vos espaces.</p>
+    </div>
+
+    <div class="presta-row reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="sun" style="width:48px;height:48px"></i>Photo HDR d'un intérieur luxueux<br><small>[ Placeholder pour votre photo ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label">Essentiel</div>
+        <h3>Photo HDR Intérieur / Extérieur</h3>
+        <p>Photos haute dynamique qui capturent chaque détail, même dans les conditions de lumière difficiles. Retouche colorimétrique professionnelle, redressement des verticales, suppression des éléments gênants. Livraison haute résolution + web.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> Résolution maximale + retouche pro incluse</div>
+      </div>
+    </div>
+
+    <div class="presta-row reverse reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="video" style="width:48px;height:48px"></i>Plans fluides d'un espace hôtelier<br><small>[ Placeholder pour votre vidéo ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label">Premium</div>
+        <h3>Vidéo Cinématique</h3>
+        <p>Vidéos fluides et stabilisées de vos espaces avec plans séquences, travellings et mouvements de caméra professionnels. Montage avec musique, transitions et texte animé. Formats optimisés pour votre site, YouTube et les réseaux.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> Montage + musique + titrage inclus</div>
+      </div>
+    </div>
+
+    <div class="presta-row reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="smartphone" style="width:48px;height:48px"></i>Reel Instagram dynamique<br><small>[ Placeholder pour votre reel ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label">Social Media</div>
+        <h3>Reels & Contenu Social</h3>
+        <p>Formats courts (15 à 60 secondes) adaptés à Instagram, TikTok et Facebook. Montage dynamique pensé pour l'engagement mobile. Transitions rapides, musique tendance, texte overlay. Le contenu que votre communauté veut voir.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> Optimisé pour chaque plateforme</div>
+      </div>
+    </div>
+
+    <div class="presta-row reverse reveal">
+      <div class="presta-visual"><div class="presta-visual-placeholder"><i data-lucide="sunset" style="width:48px;height:48px"></i>Villa au crépuscule, éclairage chaud<br><small>[ Placeholder pour votre photo twilight ]</small></div></div>
+      <div class="presta-text">
+        <div class="pt-label">Prestige</div>
+        <h3>Photo Twilight (Crépuscule)</h3>
+        <p>Captures au crépuscule réservées aux propriétés haut de gamme. L'éclairage chaud intérieur combiné au ciel bleu profond extérieur crée l'effet "wow" garanti. La photo qui arrête le scroll et déclenche l'appel.</p>
+        <div class="pt-highlight"><i data-lucide="check-circle" style="width:16px;height:16px"></i> L'effet "wow" pour le segment luxe</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- [4] GALERIE -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="overline">Portfolio</div>
+      <h2>Nos réalisations en images</h2>
+      <p>Jugez par vous-même la qualité de nos productions.</p>
+    </div>
+    <div class="gallery-filters reveal">
+      <button class="gal-btn active" data-filter="all">Tous</button>
+      <button class="gal-btn" data-filter="immo">Immobilier</button>
+      <button class="gal-btn" data-filter="archi">Architecture</button>
+      <button class="gal-btn" data-filter="hotel">Hôtellerie</button>
+      <button class="gal-btn" data-filter="commerce">Commerce</button>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gal-item" data-cat="immo"><div class="gal-item-inner"><i data-lucide="image" style="width:40px;height:40px"></i>Photo HDR<br>Appartement Cocody</div><div class="gal-overlay"><span>Immobilier</span><p>Photo HDR intérieur</p></div></div>
+      <div class="gal-item" data-cat="immo"><div class="gal-item-inner"><i data-lucide="image" style="width:40px;height:40px"></i>Photo Twilight<br>Villa Riviera</div><div class="gal-overlay"><span>Immobilier</span><p>Photo crépuscule</p></div></div>
+      <div class="gal-item" data-cat="hotel"><div class="gal-item-inner"><i data-lucide="image" style="width:40px;height:40px"></i>Suite Hôtelière<br>Chambre Premium</div><div class="gal-overlay"><span>Hôtellerie</span><p>Photo HDR chambre</p></div></div>
+      <div class="gal-item" data-cat="archi"><div class="gal-item-inner"><i data-lucide="image" style="width:40px;height:40px"></i>Façade Immeuble<br>Zone 4</div><div class="gal-overlay"><span>Architecture</span><p>Photo extérieur</p></div></div>
+      <div class="gal-item" data-cat="commerce"><div class="gal-item-inner"><i data-lucide="image" style="width:40px;height:40px"></i>Showroom Auto<br>Intérieur Premium</div><div class="gal-overlay"><span>Commerce</span><p>Photo showroom</p></div></div>
+      <div class="gal-item" data-cat="hotel"><div class="gal-item-inner"><i data-lucide="image" style="width:40px;height:40px"></i>Restaurant Hôtel<br>Ambiance Soirée</div><div class="gal-overlay"><span>Hôtellerie</span><p>Photo ambiance</p></div></div>
+    </div>
+    <div class="gallery-more reveal"><a href="/realisations" class="btn btn-outline"><i data-lucide="arrow-right" style="width:16px;height:16px"></i> Voir toutes les réalisations</a></div>
+  </div>
+</section>
+
+<!-- [5] SECTEURS -->
+<section class="sectors-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Cas d'usage</div><h2>La photo pro adaptée à votre secteur</h2></div>
+    <div class="sectors-list reveal">
+      <div class="sector-item active"><button class="sector-trigger"><h4>🏢 Immobilier</h4><i data-lucide="chevron-down" style="width:18px;height:18px"></i></button><div class="sector-body"><div class="sector-body-inner"><p>Photos d'annonces premium, vidéo de présentation, contenu pour les portails immobiliers. Chaque pièce est shootée pour maximiser la perception d'espace et de lumière.</p></div></div></div>
+      <div class="sector-item"><button class="sector-trigger"><h4>🏗️ Architecture</h4><i data-lucide="chevron-down" style="width:18px;height:18px"></i></button><div class="sector-body"><div class="sector-body-inner"><p>Documentation de projets architecturaux, rendu fidèle des matériaux et finitions, suivi photographique de chantier phase par phase.</p></div></div></div>
+      <div class="sector-item"><button class="sector-trigger"><h4>🏨 Hôtellerie & Tourisme</h4><i data-lucide="chevron-down" style="width:18px;height:18px"></i></button><div class="sector-body"><div class="sector-body-inner"><p>Chambres, espaces communs, restaurant, piscine, extérieurs. Des photos qui donnent envie de réserver immédiatement. Contenu pour Booking et TripAdvisor.</p></div></div></div>
+      <div class="sector-item"><button class="sector-trigger"><h4>🏪 Commerce & Showrooms</h4><i data-lucide="chevron-down" style="width:18px;height:18px"></i></button><div class="sector-body"><div class="sector-body-inner"><p>Devanture, intérieur, mise en scène produits. Des visuels qui reflètent le positionnement de votre marque et attirent les clients dans votre boutique.</p></div></div></div>
+      <div class="sector-item"><button class="sector-trigger"><h4>🍽️ Restauration</h4><i data-lucide="chevron-down" style="width:18px;height:18px"></i></button><div class="sector-body"><div class="sector-body-inner"><p>Ambiance du lieu, plats signature, événements. Des photos qui transmettent l'atmosphère et donnent faim. Contenu social prêt à poster.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- [6] STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Impact mesurable</div><h2>La photo pro fait la différence</h2></div>
+    <div class="stats-grid">
+      <div class="stat-card reveal rd1"><div class="stat-num">+74%</div><div class="stat-txt">D'engagement sur les annonces avec photos professionnelles</div></div>
+      <div class="stat-card reveal rd2"><div class="stat-num">3×</div><div class="stat-txt">Plus de clics que les photos amateur</div></div>
+      <div class="stat-card reveal rd3"><div class="stat-num">48h</div><div class="stat-txt">Livraison garantie pour les photos</div></div>
+      <div class="stat-card reveal rd4"><div class="stat-num">100%</div><div class="stat-txt">Droits d'utilisation cédés sur tous vos supports</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- [7] PROCESS -->
+<section class="process-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Comment ça marche</div><h2>Du brief à la livraison en 4 étapes</h2></div>
+    <div class="process-grid reveal">
+      <div class="process-step"><div class="step-num">01</div><h4>Brief</h4><p>On définit le scope : nombre de pièces, espaces extérieurs, ambiance souhaitée.</p></div>
+      <div class="process-step"><div class="step-num">02</div><h4>Shooting</h4><p>Notre équipe se déplace avec le matériel pro. Durée : 1 à 3 heures selon le projet.</p></div>
+      <div class="process-step"><div class="step-num">03</div><h4>Post-production</h4><p>Retouche HDR, étalonnage couleurs, montage vidéo. La magie opère en coulisses.</p></div>
+      <div class="process-step"><div class="step-num">04</div><h4>Livraison</h4><p>Photos haute résolution + web, vidéos multi-formats, contenus social prêts à poster.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- [8] UPSELL COMBO -->
+<section class="combo-section">
+  <div class="container">
+    <div class="combo-inner reveal">
+      <div class="overline" style="color:var(--accent);font:600 .72rem/1 var(--font-h);letter-spacing:.15em;text-transform:uppercase;margin-bottom:14px">Le pack complet</div>
+      <h2>Et si vous combiniez tout <span class="text-gradient">en un seul passage ?</span></h2>
+      <p>Un interlocuteur, un rendez-vous, tous les contenus marketing livrés. Le pack le plus rentable pour maximiser votre visibilité.</p>
+      <div class="combo-grid">
+        <div class="combo-item"><i data-lucide="camera" style="width:28px;height:28px"></i><h4>Photo HDR</h4><p>Intérieur & extérieur</p></div>
+        <div class="combo-item"><i data-lucide="video" style="width:28px;height:28px"></i><h4>Vidéo Ciné</h4><p>Montage complet</p></div>
+        <div class="combo-item"><i data-lucide="plane" style="width:28px;height:28px"></i><h4>Drone</h4><p>Vue aérienne 4K</p></div>
+        <div class="combo-item"><i data-lucide="box" style="width:28px;height:28px"></i><h4>Visite 3D</h4><p>Jumeau numérique 8K</p></div>
+      </div>
+      <a href="#contact" class="btn btn-orange"><i data-lucide="zap" style="width:18px;height:18px"></i> Demander le Pack Complet</a>
+      <p style="margin-top:16px;font-size:.82rem;color:var(--text-muted)">Découvrez aussi : <a href="visites-virtuelles-3d.html" style="color:var(--accent)">Visites Virtuelles 3D</a> · <a href="#" style="color:var(--accent)">Prises de Vues Drone</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- [9] TESTIMONIALS -->
+<section class="testi-section">
+  <div class="container"><div class="section-header reveal"><div class="overline">Témoignages</div><h2>Ce que nos clients disent</h2></div></div>
+  <div class="testi-scroll">
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Les photos d'Arkedia ont transformé nos annonces. On reçoit 3 fois plus d'appels depuis qu'on utilise leurs visuels professionnels.</div><div class="testi-author"><div class="testi-avatar">AP</div><div><div class="testi-name">Agence Prestige CI</div><div class="testi-role">Immobilier</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">La vidéo cinématique de notre hôtel est devenue notre meilleur outil marketing. Les clients réservent après avoir vu la vidéo.</div><div class="testi-author"><div class="testi-avatar">HL</div><div><div class="testi-name">Hôtel Lagunaire</div><div class="testi-role">Hôtellerie</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Les reels Instagram qu'ils ont produits pour notre restaurant ont généré plus d'engagement que tout ce qu'on avait fait avant.</div><div class="testi-author"><div class="testi-avatar">GB</div><div><div class="testi-name">Le Gourmet Babi</div><div class="testi-role">Restauration</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Rapport qualité/prix imbattable. Un seul passage et on a eu photos, vidéo et reels. Tout livré en 48h.</div><div class="testi-author"><div class="testi-avatar">SC</div><div><div class="testi-name">Showroom Concept</div><div class="testi-role">Commerce</div></div></div></div>
+    <!-- Duplication pour boucle -->
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Les photos d'Arkedia ont transformé nos annonces. On reçoit 3 fois plus d'appels depuis qu'on utilise leurs visuels professionnels.</div><div class="testi-author"><div class="testi-avatar">AP</div><div><div class="testi-name">Agence Prestige CI</div><div class="testi-role">Immobilier</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">La vidéo cinématique de notre hôtel est devenue notre meilleur outil marketing. Les clients réservent après avoir vu la vidéo.</div><div class="testi-author"><div class="testi-avatar">HL</div><div><div class="testi-name">Hôtel Lagunaire</div><div class="testi-role">Hôtellerie</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Les reels Instagram qu'ils ont produits pour notre restaurant ont généré plus d'engagement que tout ce qu'on avait fait avant.</div><div class="testi-author"><div class="testi-avatar">GB</div><div><div class="testi-name">Le Gourmet Babi</div><div class="testi-role">Restauration</div></div></div></div>
+    <div class="testi-card"><div class="testi-stars">★★★★★</div><div class="testi-quote">Rapport qualité/prix imbattable. Un seul passage et on a eu photos, vidéo et reels. Tout livré en 48h.</div><div class="testi-author"><div class="testi-avatar">SC</div><div><div class="testi-name">Showroom Concept</div><div class="testi-role">Commerce</div></div></div></div>
+  </div>
+</section>
+
+<!-- [10] FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-header reveal"><div class="overline">Questions fréquentes</div><h2>Tout savoir sur nos prestations photo & vidéo</h2></div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q">Combien coûte un shooting photo immobilier à Abidjan ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Nos tarifs varient selon la surface et les prestations. Contactez-nous pour un devis personnalisé. Nous proposons des packages combinés (photo + vidéo + drone) avec tarifs dégressifs.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Quel est le délai de livraison ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">48 à 72 heures ouvrées pour les photos. 5 jours ouvrés pour la vidéo montée. Les reels sont livrés avec les photos.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Les photos sont-elles retouchées ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Oui. Toutes nos photos passent par une post-production professionnelle : HDR, correction des couleurs, redressement des verticales, suppression des éléments gênants si besoin.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Puis-je utiliser les photos librement ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Oui. Vous recevez la cession complète des droits d'utilisation pour tous vos supports : site web, réseaux sociaux, print, annonces immobilières.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Quels formats sont livrés ? <i data-lucide="plus"></i></button><div class="faq-a"><div class="faq-a-inner">Photos : JPEG haute résolution + versions web optimisées. Vidéo : MP4 en 4K + versions adaptées pour chaque réseau social. Reels : format vertical 9:16 prêt à poster.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- [11] CTA + FORM -->
+<section class="cta-section" id="contact">
+  <div class="cta-inner">
+    <h2>Des visuels qui font <span class="text-gradient">la différence</span></h2>
+    <p>Devis gratuit en 24h. Un seul rendez-vous pour tous vos contenus.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:20px">
+      <a href="https://wa.me/2250700342826" target="_blank" class="btn btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 01-5.39-1.586l-.377-.232-3.91 1.31 1.31-3.91-.232-.377A9.94 9.94 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg> WhatsApp Direct</a>
+    </div>
+    <div class="contact-form reveal">
+      <h3>Décrivez votre projet photo / vidéo</h3>
+      <form action="contact.php" method="POST">
+        <div class="form-grid">
+          <div class="form-group"><label>Nom & Prénom</label><input type="text" name="nom" placeholder="Votre nom complet" required></div>
+          <div class="form-group"><label>Entreprise</label><input type="text" name="entreprise" placeholder="Nom de votre société"></div>
+          <div class="form-group"><label>Téléphone</label><input type="tel" name="telephone" placeholder="+225 07 00 34 2826" required></div>
+          <div class="form-group"><label>Type de prestation</label><select name="type_projet"><option value="Photo HDR">Photo HDR</option><option value="Vidéo Cinématique">Vidéo Cinématique</option><option value="Reels Social">Reels & Contenu Social</option><option value="Photo Twilight">Photo Twilight</option><option value="Pack Complet">Pack Complet (Photo+Vidéo+Drone+3D)</option><option value="Autre">Autre</option></select></div>
+          <div class="form-group form-full"><label>Localisation</label><input type="text" name="localisation" placeholder="Ex: Cocody, Zone 4, Marcory..."></div>
+          <div class="form-group form-full"><label>Décrivez votre besoin</label><textarea name="message" rows="4" placeholder="Type de bien, nombre de pièces, ambiance souhaitée, délai..." required></textarea></div>
+          <div class="form-full"><button type="submit" class="contact-submit">ENVOYER MA DEMANDE DE DEVIS</button></div>
+        </div>
+      </form>
+      <div class="form-ps">🔒 Vos données sont sécurisées. Réponse sous 24h.<br>⚡ <strong>Places limitées ce mois-ci</strong> — nos créneaux de shooting se remplissent vite.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col"><div class="footer-brand"><img src="favicon.svg" alt="Logo">ARKEDIA<span>3D</span></div><p style="font-size:.88rem">Donnez une nouvelle dimension à vos espaces.</p></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="/cdn-cgi/l/email-protection#c5a6aaabb1a4a6b185a4b7aea0a1aca4f6a1eba6ac"><span class="__cf_email__" data-cfemail="ceada1a0baafadba8eafbca5abaaa7affdaae0ada7">[email&#160;protected]</span></a></li><li>+225 07 00 34 2826</li><li>Abidjan, Côte d'Ivoire</li></ul></div>
+    <div class="footer-col"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="visites-virtuelles-3d.html">Visites 3D</a></li><li><a href="#">Photo & Vidéo</a></li><li><a href="#contact">Devis</a></li></ul></div>
+    <div class="footer-col"><h4>Suivez-nous</h4><div class="social-row"><a href="https://www.linkedin.com/company/arkedia3d/" target="_blank"><i data-lucide="linkedin" style="width:16px;height:16px"></i></a><a href="https://www.instagram.com/arkedia3d/" target="_blank"><i data-lucide="instagram" style="width:16px;height:16px"></i></a><a href="#"><i data-lucide="facebook" style="width:16px;height:16px"></i></a><a href="https://www.tiktok.com/@arkedia3d4/" target="_blank"><i data-lucide="music" style="width:16px;height:16px"></i></a></div></div>
+  </div>
+  <div class="copyright">&copy; 2025 ARKEDIA 3D — Tous droits réservés. · <a href="#" style="color:var(--accent)">Mentions légales</a> · <a href="#" style="color:var(--accent)">CGV</a></div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/2250700342826" target="_blank" class="wa-float"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.613l4.458-1.495A11.952 11.952 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 01-5.39-1.586l-.377-.232-3.91 1.31 1.31-3.91-.232-.377A9.94 9.94 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg></a>
+
+<!-- SCRIPTS -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+try{lucide.createIcons()}catch(e){}
+const navbar=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{navbar.classList.toggle('scrolled',window.scrollY>40)});
+const obs=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('visible')})},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(btn=>{btn.addEventListener('click',()=>{const w=btn.classList.contains('open');document.querySelectorAll('.faq-q').forEach(b=>{b.classList.remove('open');b.nextElementSibling.style.maxHeight=null});if(!w){btn.classList.add('open');btn.nextElementSibling.style.maxHeight=btn.nextElementSibling.scrollHeight+'px'}})});
+
+// Gallery filter
+document.querySelectorAll('.gal-btn').forEach(btn=>{btn.addEventListener('click',()=>{document.querySelectorAll('.gal-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.gal-item').forEach(item=>{item.style.display=(f==='all'||item.dataset.cat===f)?'':'none'})})});
+
+// Sector accordion
+document.querySelectorAll('.sector-item').forEach(item=>{
+  const trigger=item.querySelector('.sector-trigger');
+  const body=item.querySelector('.sector-body');
+  if(item.classList.contains('active'))body.style.maxHeight=body.scrollHeight+'px';
+  trigger.addEventListener('click',()=>{
+    const wasActive=item.classList.contains('active');
+    document.querySelector
